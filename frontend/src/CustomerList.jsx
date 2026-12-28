@@ -2,7 +2,8 @@ import { useEffect, useState } from 'react'
 import { apiFetch } from './api.js'
 import CustomerDetails from './CustomerDetails.jsx'
 import CustomerForm from './CustomerForm.jsx'
-import { EditIcon, ViewIcon } from './Icons.jsx'
+import DeleteCustomer from './DeleteCustomer.jsx'
+import { DeleteIcon, EditIcon, ViewIcon } from './Icons.jsx'
 
 function CustomerList() {
   const [customers, setCustomers] = useState([])
@@ -13,6 +14,8 @@ function CustomerList() {
   const [adding, setAdding] = useState(false)
   // The customer being edited. null means the edit form is closed.
   const [editing, setEditing] = useState(null)
+  // The customer we are asking "Are you sure?" about.
+  const [deleting, setDeleting] = useState(null)
 
   // The empty [] means: run this once, when the component first appears.
   useEffect(() => {
@@ -45,6 +48,11 @@ function CustomerList() {
   // Swap the old version of the customer for the new one, and keep the rest.
   function handleEdited(customer) {
     setCustomers((current) => current.map((old) => (old.id === customer.id ? customer : old)))
+  }
+
+  // Keep every customer except the deleted one.
+  function handleDeleted(customerId) {
+    setCustomers((current) => current.filter((customer) => customer.id !== customerId))
   }
 
   return (
@@ -90,8 +98,8 @@ function CustomerList() {
                     )}
                   </td>
                   <td className="px-2 py-4 sm:px-4">
-                    {/* -ml-2 lines the icons up with the column heading. */}
-                    <div className="-my-2 -ml-2 flex gap-1">
+                    {/* The negative margin lines the icons up with the column heading. */}
+                    <div className="-my-2 -ml-1.5 flex sm:-ml-2 sm:gap-1">
                       <IconButton
                         title="View"
                         label={`View ${customer.first_name} ${customer.last_name}`}
@@ -105,6 +113,14 @@ function CustomerList() {
                         onClick={() => setEditing(customer)}
                       >
                         <EditIcon />
+                      </IconButton>
+                      <IconButton
+                        title="Delete"
+                        label={`Delete ${customer.first_name} ${customer.last_name}`}
+                        onClick={() => setDeleting(customer)}
+                        danger
+                      >
+                        <DeleteIcon />
                       </IconButton>
                     </div>
                   </td>
@@ -126,6 +142,15 @@ function CustomerList() {
         />
       )}
 
+      {deleting && (
+        <DeleteCustomer
+          key={deleting.id}
+          customer={deleting}
+          onDeleted={handleDeleted}
+          onClose={() => setDeleting(null)}
+        />
+      )}
+
       {/* key makes React build a fresh modal for each customer. */}
       {selectedId !== null && (
         <CustomerDetails
@@ -139,14 +164,16 @@ function CustomerList() {
 }
 
 // title is the tooltip. label tells screen readers which customer it is for.
-function IconButton({ title, label, onClick, children }) {
+function IconButton({ title, label, onClick, danger = false, children }) {
   return (
     <button
       type="button"
       title={title}
       aria-label={label}
       onClick={onClick}
-      className="cursor-pointer rounded-full p-2 text-link transition duration-300 hover:bg-link/10 active:scale-90"
+      className={`cursor-pointer rounded-full p-1.5 transition duration-300 active:scale-90 sm:p-2 ${
+        danger ? 'text-red-600 hover:bg-red-600/10' : 'text-link hover:bg-link/10'
+      }`}
     >
       {children}
     </button>

@@ -4,7 +4,8 @@ import { useEffect, useId, useRef } from 'react'
 const CLOSE_TIME = 300
 
 // children is whatever we put between <Modal> and </Modal>.
-function Modal({ title, onClose, children }) {
+// compact is for short messages: it is only as tall as its content.
+function Modal({ title, onClose, compact = false, children }) {
   const titleId = useId()
   const dialogRef = useRef(null)
   const closeTimer = useRef(null)
@@ -27,7 +28,9 @@ function Modal({ title, onClose, children }) {
       ref={dialogRef}
       onClose={handleClose}
       aria-labelledby={titleId}
-      className="modal m-auto min-h-112 w-[calc(100%-2rem)] max-w-xl rounded-card bg-white p-6 text-ink shadow-2xl sm:p-10"
+      className={`modal m-auto w-[calc(100%-2rem)] rounded-card bg-white p-6 text-ink shadow-2xl sm:p-10 ${
+        compact ? 'max-w-lg' : 'min-h-112 max-w-xl'
+      }`}
     >
       <div className="flex items-center justify-between">
         <h2 id={titleId} className="text-3xl font-semibold tracking-tight">

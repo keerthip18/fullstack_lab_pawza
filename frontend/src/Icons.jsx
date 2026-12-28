@@ -25,6 +25,16 @@ export function ViewIcon() {
   )
 }
 
+export function DeleteIcon() {
+  return (
+    <Icon>
+      <path d="M4 6.5h16M9 6.5V4.5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2" />
+      <path d="M6 6.5l.8 12.6a1.5 1.5 0 0 0 1.5 1.4h7.4a1.5 1.5 0 0 0 1.5-1.4L18 6.5" />
+      <path d="M10 10.5v6M14 10.5v6" />
+    </Icon>
+  )
+}
+
 export function EditIcon() {
   return (
     <Icon>
