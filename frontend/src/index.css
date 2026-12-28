@@ -1,0 +1,132 @@
+@import "tailwindcss";
+
+/* Design values. Each one becomes a Tailwind class:
+   --color-ink -> text-ink, --radius-card -> rounded-card, and so on. */
+@theme {
+  /* Macs show Apple's San Francisco font here, other systems use a fallback. */
+  --font-sans: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+
+  --color-page: #f5f5f7;
+  --color-ink: #1d1d1f;
+  --color-muted: #6e6e73;
+  --color-link: #0066cc;
+
+  --radius-card: 28px;
+  --shadow-card: 2px 4px 12px rgb(0 0 0 / 0.08);
+
+  /* Starts quickly and slows down gently. */
+  --ease-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --animate-rise: rise 0.8s var(--ease-smooth) both;
+
+  --animate-panel: panel 0.5s var(--ease-smooth) both;
+
+  /* A new API call starts bright blue, then fades to its normal color. */
+  --animate-flash: flash 1.5s ease-out;
+
+  @keyframes flash {
+    from {
+      background-color: rgb(0 102 204 / 0.45);
+    }
+  }
+
+  @keyframes panel {
+    from {
+      opacity: 0;
+      transform: translateX(40px);
+    }
+  }
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+  }
+}
+
+@layer base {
+  body {
+    background: var(--color-page);
+    color: var(--color-ink);
+    font-size: 17px;
+    letter-spacing: -0.022em;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Stop the page behind the modal from scrolling. */
+  html:has(dialog[open]) {
+    overflow: hidden;
+  }
+}
+
+@layer components {
+  /* The closed look. The modal fades out to this.
+     allow-discrete keeps it visible until the fade has finished.
+     Keep 0.3s the same as CLOSE_TIME in CustomerDetails.jsx. */
+  .modal {
+    opacity: 0;
+    transform: translateY(24px) scale(0.96);
+    transition:
+      opacity 0.3s ease,
+      transform 0.3s ease,
+      display 0.3s allow-discrete,
+      overlay 0.3s allow-discrete;
+  }
+
+  .modal::backdrop {
+    background: rgb(0 0 0 / 0.4);
+    backdrop-filter: blur(12px);
+    opacity: 0;
+    transition:
+      opacity 0.3s ease,
+      display 0.3s allow-discrete,
+      overlay 0.3s allow-discrete;
+  }
+
+  .modal[open] {
+    opacity: 1;
+    transform: none;
+    transition-duration: 0.5s;
+    transition-timing-function: var(--ease-smooth);
+  }
+
+  .modal[open]::backdrop {
+    opacity: 1;
+  }
+
+  /* On a wide screen, keep the modal and its blur off the API panel (24rem wide),
+     so you can still watch the calls while a modal is open. */
+  @media (width >= 64rem) {
+    html:has(.api-panel) .modal {
+      right: 24rem;
+    }
+    html:has(.api-panel) .modal::backdrop {
+      right: 24rem;
+    }
+  }
+
+  /* Where the opening animation starts from. */
+  @starting-style {
+    .modal[open] {
+      opacity: 0;
+      transform: translateY(24px) scale(0.96);
+    }
+
+    .modal[open]::backdrop {
+      opacity: 0;
+    }
+  }
+}
+
+/* Some people turn animations off in their system settings. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after,
+  *::backdrop {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0s !important;
+    transition-duration: 0.01ms !important;
+  }
+}
