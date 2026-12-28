@@ -10,6 +10,8 @@
   --color-ink: #1d1d1f;
   --color-muted: #6e6e73;
   --color-link: #0066cc;
+  /* The yellow of the shopping buttons on the Checkout page. */
+  --color-buy: #ffd814;
 
   --radius-card: 28px;
   --shadow-card: 2px 4px 12px rgb(0 0 0 / 0.08);

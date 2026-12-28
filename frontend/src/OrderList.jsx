@@ -3,6 +3,7 @@ import { loadJson } from './api.js'
 import ConfirmDelete from './ConfirmDelete.jsx'
 import FilterButton from './FilterButton.jsx'
 import { formatPrice } from './formatPrice.js'
+import { getNextNumber } from './getNextNumber.js'
 import IconButton from './IconButton.jsx'
 import { DeleteIcon, EditIcon, ViewIcon } from './Icons.jsx'
 import { inputStyle } from './inputStyle.js'
@@ -10,12 +11,6 @@ import OrderDetails from './OrderDetails.jsx'
 import OrderForm from './OrderForm.jsx'
 import OrderStatus from './OrderStatus.jsx'
 import { ORDER_STATUSES } from './orderStatuses.js'
-
-// Suggests the number after the highest one, so ORD-0017 gives ORD-0018.
-function getNextNumber(orders) {
-  const numbers = orders.map((order) => Number(order.order_number.match(/^ORD-(\d+)$/)?.[1] ?? 0))
-  return `ORD-${String(Math.max(0, ...numbers) + 1).padStart(4, '0')}`
-}
 
 function OrderList() {
   const [orders, setOrders] = useState([])

@@ -1,5 +1,6 @@
 import { useState, useSyncExternalStore } from 'react'
 import ApiPanel from './ApiPanel.jsx'
+import Checkout from './Checkout.jsx'
 import CustomerList from './CustomerList.jsx'
 import OrderList from './OrderList.jsx'
 import ProductList from './ProductList.jsx'
@@ -19,6 +20,11 @@ const PAGES = {
     title: 'Orders',
     tagline: 'Every sale, from pending to delivered.',
     Content: OrderList,
+  },
+  checkout: {
+    title: 'Checkout',
+    tagline: 'Find it, add it, check it out.',
+    Content: Checkout,
   },
 }
 
@@ -58,7 +64,7 @@ function App() {
             className="size-10 transition-transform duration-500 ease-smooth hover:scale-110 hover:-rotate-6"
           />
           <span className="hidden font-semibold sm:inline">Pawza</span>
-          <nav className="flex gap-3 text-sm sm:ml-6 sm:gap-6">
+          <nav className="flex gap-2 text-[13px] sm:ml-6 sm:gap-6 sm:text-sm">
             {Object.entries(PAGES).map(([name, { title }]) => (
               <a
                 key={name}

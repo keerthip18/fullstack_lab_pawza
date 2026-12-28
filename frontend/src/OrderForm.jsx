@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { apiFetch } from './api.js'
+import { findMessages } from './findMessages.js'
 import { formatAddress } from './formatAddress.js'
 import { formatPrice } from './formatPrice.js'
 import Input from './Input.jsx'
@@ -7,13 +8,7 @@ import { inputStyle } from './inputStyle.js'
 import Modal from './Modal.jsx'
 import { ORDER_STATUSES } from './orderStatuses.js'
 import ProductPicker from './ProductPicker.jsx'
-
-// Django's errors can be text, lists or objects inside each other. This finds
-// every message in them, however deep it is.
-function findMessages(errors) {
-  if (typeof errors === 'string') return [errors]
-  return Object.values(errors ?? {}).flatMap(findMessages)
-}
+import Select from './Select.jsx'
 
 // Like the other forms: with an order it edits, without one it adds.
 function OrderForm({ order, nextNumber, customers, products, onSaved, onClose }) {
@@ -216,19 +211,6 @@ function OrderForm({ order, nextNumber, customers, products, onSaved, onClose })
         </button>
       </form>
     </Modal>
-  )
-}
-
-function Select({ label, name, children, ...props }) {
-  return (
-    <div>
-      <label htmlFor={name} className="mb-1.5 block text-sm text-muted">
-        {label}
-      </label>
-      <select id={name} name={name} className={inputStyle} {...props}>
-        {children}
-      </select>
-    </div>
   )
 }
 

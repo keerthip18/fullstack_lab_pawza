@@ -43,3 +43,13 @@ export function EditIcon() {
     </Icon>
   )
 }
+
+export function CartIcon() {
+  return (
+    <Icon>
+      <path d="M2.5 4h2.2l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.2L20.5 8H5.6" />
+      <circle cx="9.5" cy="20" r="1.2" />
+      <circle cx="16.5" cy="20" r="1.2" />
+    </Icon>
+  )
+}
