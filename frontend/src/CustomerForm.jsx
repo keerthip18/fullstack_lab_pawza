@@ -6,9 +6,12 @@ import Modal from './Modal.jsx'
 
 const ADDRESS_FIELDS = ['address_type', 'address_line1', 'address_line2', 'city', 'state', 'zip_code']
 
-// Keep only the address fields we edit, and leave out id, created_at and so on.
+// Keep only the id and the fields we edit, and leave out created_at and so on.
 function pickAddressFields(address) {
-  return Object.fromEntries(ADDRESS_FIELDS.map((field) => [field, address[field]]))
+  return {
+    id: address.id,
+    ...Object.fromEntries(ADDRESS_FIELDS.map((field) => [field, address[field]])),
+  }
 }
 
 // Django reports address errors in the same order we sent them. Rename each one
@@ -86,11 +89,15 @@ function CustomerForm({ customer, onSaved, onClose }) {
       data.profile = { date_of_birth: dateOfBirth, preferences }
     }
 
-    // Django replaces all the addresses when we send any, so send the full list,
-    // and only when something in it changed.
-    const addresses = rows.map((row) =>
-      Object.fromEntries(ADDRESS_FIELDS.map((field) => [field, values.get(`${field}-${row.key}`)])),
-    )
+    // Django removes any address missing from the list, so send all of them,
+    // and only when something changed. The id tells Django which one to update.
+    // A new address has no id, and JSON leaves out undefined values.
+    const addresses = rows.map((row) => ({
+      id: row.id,
+      ...Object.fromEntries(
+        ADDRESS_FIELDS.map((field) => [field, values.get(`${field}-${row.key}`)]),
+      ),
+    }))
     const oldAddresses = (customer?.addresses ?? []).map(pickAddressFields)
     if (JSON.stringify(addresses) !== JSON.stringify(oldAddresses)) {
       data.addresses = addresses
@@ -115,6 +122,10 @@ function CustomerForm({ customer, onSaved, onClose }) {
       // 400 means Django checked the data and found a problem.
       if (response.status === 400) {
         const { profile, addresses: addressErrors = [], ...errors } = await response.json()
+        if (typeof addressErrors[0] === 'string') {
+          // A message about the whole list, not about one box.
+          setError(addressErrors.join(' '))
+        }
         setFieldErrors({ ...errors, ...profile, ...nameAddressErrors(addressErrors, rows) })
         return
       }
