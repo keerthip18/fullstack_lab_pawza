@@ -1,0 +1,4296 @@
+{
+  "categories": [
+    {
+      "category_name": "iPhone",
+      "description": "All iPhone models"
+    },
+    {
+      "category_name": "iPad",
+      "description": "All iPad models"
+    },
+    {
+      "category_name": "Mac",
+      "description": "All Mac computers"
+    },
+    {
+      "category_name": "Apple Watch",
+      "description": "All Apple Watch models"
+    },
+    {
+      "category_name": "Audio",
+      "description": "AirPods and HomePod speakers"
+    },
+    {
+      "category_name": "TV and Home",
+      "description": "Apple TV, HomePod and HomeView"
+    },
+    {
+      "category_name": "Vision",
+      "description": "Apple Vision Pro"
+    },
+    {
+      "category_name": "Displays",
+      "description": "Desktop displays"
+    },
+    {
+      "category_name": "Accessories",
+      "description": "Keyboards, mice, pencils and AirTag"
+    },
+    {
+      "category_name": "Laptops",
+      "description": "Portable Macs"
+    },
+    {
+      "category_name": "Desktops",
+      "description": "Desktop Macs"
+    },
+    {
+      "category_name": "Wearables",
+      "description": "Watch, AirPods and Vision Pro"
+    },
+    {
+      "category_name": "Gift Cards",
+      "description": "No products yet, useful for LEFT JOIN practice"
+    }
+  ],
+  "products": [
+    {
+      "product_name": "iPhone Duo 256GB Night Sky",
+      "description": "Foldable iPhone, 7.6-inch inner display",
+      "sku": "IPH-DUO-256GB-NIGSKY",
+      "price": "2000.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone Duo 256GB Star White",
+      "description": "Foldable iPhone, 7.6-inch inner display",
+      "sku": "IPH-DUO-256GB-STAWHI",
+      "price": "2000.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone Duo 512GB Night Sky",
+      "description": "Foldable iPhone, 7.6-inch inner display",
+      "sku": "IPH-DUO-512GB-NIGSKY",
+      "price": "2200.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone Duo 512GB Star White",
+      "description": "Foldable iPhone, 7.6-inch inner display",
+      "sku": "IPH-DUO-512GB-STAWHI",
+      "price": "2200.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone Duo 1TB Night Sky",
+      "description": "Foldable iPhone, 7.6-inch inner display",
+      "sku": "IPH-DUO-1TB-NIGSKY",
+      "price": "2600.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone Duo 1TB Star White",
+      "description": "Foldable iPhone, 7.6-inch inner display",
+      "sku": "IPH-DUO-1TB-STAWHI",
+      "price": "2600.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone Duo 2TB Night Sky",
+      "description": "Foldable iPhone, 7.6-inch inner display",
+      "sku": "IPH-DUO-2TB-NIGSKY",
+      "price": "3200.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone Duo 2TB Star White",
+      "description": "Foldable iPhone, 7.6-inch inner display",
+      "sku": "IPH-DUO-2TB-STAWHI",
+      "price": "3200.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 18 Pro 256GB Silver",
+      "description": "6.3-inch display",
+      "sku": "IPH-18PRO-256GB-SIL",
+      "price": "1200.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 18 Pro 256GB Black",
+      "description": "6.3-inch display",
+      "sku": "IPH-18PRO-256GB-BLA",
+      "price": "1200.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 18 Pro 256GB Glacier",
+      "description": "6.3-inch display",
+      "sku": "IPH-18PRO-256GB-GLA",
+      "price": "1200.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 18 Pro 256GB Burgundy",
+      "description": "6.3-inch display",
+      "sku": "IPH-18PRO-256GB-BUR",
+      "price": "1200.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 18 Pro 512GB Silver",
+      "description": "6.3-inch display",
+      "sku": "IPH-18PRO-512GB-SIL",
+      "price": "1400.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 18 Pro 512GB Black",
+      "description": "6.3-inch display",
+      "sku": "IPH-18PRO-512GB-BLA",
+      "price": "1400.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 18 Pro 512GB Glacier",
+      "description": "6.3-inch display",
+      "sku": "IPH-18PRO-512GB-GLA",
+      "price": "1400.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 18 Pro 512GB Burgundy",
+      "description": "6.3-inch display",
+      "sku": "IPH-18PRO-512GB-BUR",
+      "price": "1400.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 18 Pro 1TB Silver",
+      "description": "6.3-inch display",
+      "sku": "IPH-18PRO-1TB-SIL",
+      "price": "1800.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 18 Pro 1TB Black",
+      "description": "6.3-inch display",
+      "sku": "IPH-18PRO-1TB-BLA",
+      "price": "1800.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 18 Pro 1TB Glacier",
+      "description": "6.3-inch display",
+      "sku": "IPH-18PRO-1TB-GLA",
+      "price": "1800.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 18 Pro 1TB Burgundy",
+      "description": "6.3-inch display",
+      "sku": "IPH-18PRO-1TB-BUR",
+      "price": "1800.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 18 Pro 2TB Silver",
+      "description": "6.3-inch display",
+      "sku": "IPH-18PRO-2TB-SIL",
+      "price": "2400.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 18 Pro 2TB Black",
+      "description": "6.3-inch display",
+      "sku": "IPH-18PRO-2TB-BLA",
+      "price": "2400.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 18 Pro 2TB Glacier",
+      "description": "6.3-inch display",
+      "sku": "IPH-18PRO-2TB-GLA",
+      "price": "2400.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 18 Pro 2TB Burgundy",
+      "description": "6.3-inch display",
+      "sku": "IPH-18PRO-2TB-BUR",
+      "price": "2400.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 18 Pro Max 256GB Silver",
+      "description": "6.9-inch display",
+      "sku": "IPH-18PMAX-256GB-SIL",
+      "price": "1300.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 18 Pro Max 256GB Black",
+      "description": "6.9-inch display",
+      "sku": "IPH-18PMAX-256GB-BLA",
+      "price": "1300.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 18 Pro Max 256GB Glacier",
+      "description": "6.9-inch display",
+      "sku": "IPH-18PMAX-256GB-GLA",
+      "price": "1300.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 18 Pro Max 256GB Burgundy",
+      "description": "6.9-inch display",
+      "sku": "IPH-18PMAX-256GB-BUR",
+      "price": "1300.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 18 Pro Max 512GB Silver",
+      "description": "6.9-inch display",
+      "sku": "IPH-18PMAX-512GB-SIL",
+      "price": "1500.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 18 Pro Max 512GB Black",
+      "description": "6.9-inch display",
+      "sku": "IPH-18PMAX-512GB-BLA",
+      "price": "1500.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 18 Pro Max 512GB Glacier",
+      "description": "6.9-inch display",
+      "sku": "IPH-18PMAX-512GB-GLA",
+      "price": "1500.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 18 Pro Max 512GB Burgundy",
+      "description": "6.9-inch display",
+      "sku": "IPH-18PMAX-512GB-BUR",
+      "price": "1500.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 18 Pro Max 1TB Silver",
+      "description": "6.9-inch display",
+      "sku": "IPH-18PMAX-1TB-SIL",
+      "price": "1900.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 18 Pro Max 1TB Black",
+      "description": "6.9-inch display",
+      "sku": "IPH-18PMAX-1TB-BLA",
+      "price": "1900.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 18 Pro Max 1TB Glacier",
+      "description": "6.9-inch display",
+      "sku": "IPH-18PMAX-1TB-GLA",
+      "price": "1900.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 18 Pro Max 1TB Burgundy",
+      "description": "6.9-inch display",
+      "sku": "IPH-18PMAX-1TB-BUR",
+      "price": "1900.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 18 Pro Max 2TB Silver",
+      "description": "6.9-inch display",
+      "sku": "IPH-18PMAX-2TB-SIL",
+      "price": "2500.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 18 Pro Max 2TB Black",
+      "description": "6.9-inch display",
+      "sku": "IPH-18PMAX-2TB-BLA",
+      "price": "2500.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 18 Pro Max 2TB Glacier",
+      "description": "6.9-inch display",
+      "sku": "IPH-18PMAX-2TB-GLA",
+      "price": "2500.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 18 Pro Max 2TB Burgundy",
+      "description": "6.9-inch display",
+      "sku": "IPH-18PMAX-2TB-BUR",
+      "price": "2500.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone Air 256GB Sky Blue",
+      "description": "6.5-inch display, ultra thin",
+      "sku": "IPH-AIR-256GB-SKYBLU",
+      "price": "1100.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone Air 256GB Light Gold",
+      "description": "6.5-inch display, ultra thin",
+      "sku": "IPH-AIR-256GB-LIGGOL",
+      "price": "1100.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone Air 256GB Cloud White",
+      "description": "6.5-inch display, ultra thin",
+      "sku": "IPH-AIR-256GB-CLOWHI",
+      "price": "1100.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone Air 256GB Space Black",
+      "description": "6.5-inch display, ultra thin",
+      "sku": "IPH-AIR-256GB-SPABLA",
+      "price": "1100.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone Air 512GB Sky Blue",
+      "description": "6.5-inch display, ultra thin",
+      "sku": "IPH-AIR-512GB-SKYBLU",
+      "price": "1300.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone Air 512GB Light Gold",
+      "description": "6.5-inch display, ultra thin",
+      "sku": "IPH-AIR-512GB-LIGGOL",
+      "price": "1300.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone Air 512GB Cloud White",
+      "description": "6.5-inch display, ultra thin",
+      "sku": "IPH-AIR-512GB-CLOWHI",
+      "price": "1300.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone Air 512GB Space Black",
+      "description": "6.5-inch display, ultra thin",
+      "sku": "IPH-AIR-512GB-SPABLA",
+      "price": "1300.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone Air 1TB Sky Blue",
+      "description": "6.5-inch display, ultra thin",
+      "sku": "IPH-AIR-1TB-SKYBLU",
+      "price": "1700.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone Air 1TB Light Gold",
+      "description": "6.5-inch display, ultra thin",
+      "sku": "IPH-AIR-1TB-LIGGOL",
+      "price": "1700.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone Air 1TB Cloud White",
+      "description": "6.5-inch display, ultra thin",
+      "sku": "IPH-AIR-1TB-CLOWHI",
+      "price": "1700.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone Air 1TB Space Black",
+      "description": "6.5-inch display, ultra thin",
+      "sku": "IPH-AIR-1TB-SPABLA",
+      "price": "1700.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 17 256GB Mist Blue",
+      "description": "6.3-inch display",
+      "sku": "IPH-17-256GB-MISBLU",
+      "price": "900.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 17 256GB Lavender",
+      "description": "6.3-inch display",
+      "sku": "IPH-17-256GB-LAV",
+      "price": "900.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 17 256GB Black",
+      "description": "6.3-inch display",
+      "sku": "IPH-17-256GB-BLA",
+      "price": "900.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 17 256GB White",
+      "description": "6.3-inch display",
+      "sku": "IPH-17-256GB-WHI",
+      "price": "900.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 17 256GB Sage",
+      "description": "6.3-inch display",
+      "sku": "IPH-17-256GB-SAG",
+      "price": "900.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 17 512GB Mist Blue",
+      "description": "6.3-inch display",
+      "sku": "IPH-17-512GB-MISBLU",
+      "price": "1100.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 17 512GB Lavender",
+      "description": "6.3-inch display",
+      "sku": "IPH-17-512GB-LAV",
+      "price": "1100.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 17 512GB Black",
+      "description": "6.3-inch display",
+      "sku": "IPH-17-512GB-BLA",
+      "price": "1100.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 17 512GB White",
+      "description": "6.3-inch display",
+      "sku": "IPH-17-512GB-WHI",
+      "price": "1100.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 17 512GB Sage",
+      "description": "6.3-inch display",
+      "sku": "IPH-17-512GB-SAG",
+      "price": "1100.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 17e 256GB Soft Pink",
+      "description": "6.1-inch display",
+      "sku": "IPH-17E-256GB-SOFPIN",
+      "price": "700.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 17e 256GB White",
+      "description": "6.1-inch display",
+      "sku": "IPH-17E-256GB-WHI",
+      "price": "700.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 17e 256GB Black",
+      "description": "6.1-inch display",
+      "sku": "IPH-17E-256GB-BLA",
+      "price": "700.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 17e 512GB Soft Pink",
+      "description": "6.1-inch display",
+      "sku": "IPH-17E-512GB-SOFPIN",
+      "price": "900.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 17e 512GB White",
+      "description": "6.1-inch display",
+      "sku": "IPH-17E-512GB-WHI",
+      "price": "900.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPhone 17e 512GB Black",
+      "description": "6.1-inch display",
+      "sku": "IPH-17E-512GB-BLA",
+      "price": "900.00",
+      "is_active": true,
+      "categories": [
+        "iPhone"
+      ]
+    },
+    {
+      "product_name": "iPad Pro 11-inch 256GB Wi-Fi Space Black",
+      "description": "M5 chip, 11-inch display",
+      "sku": "IPAD-PRO11-256GB-WIFI-SPABLA",
+      "price": "1200.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Pro 11-inch 256GB Wi-Fi Silver",
+      "description": "M5 chip, 11-inch display",
+      "sku": "IPAD-PRO11-256GB-WIFI-SIL",
+      "price": "1200.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Pro 11-inch 256GB Wi-Fi + Cellular Space Black",
+      "description": "M5 chip, 11-inch display",
+      "sku": "IPAD-PRO11-256GB-CELL-SPABLA",
+      "price": "1400.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Pro 11-inch 256GB Wi-Fi + Cellular Silver",
+      "description": "M5 chip, 11-inch display",
+      "sku": "IPAD-PRO11-256GB-CELL-SIL",
+      "price": "1400.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Pro 11-inch 512GB Wi-Fi Space Black",
+      "description": "M5 chip, 11-inch display",
+      "sku": "IPAD-PRO11-512GB-WIFI-SPABLA",
+      "price": "1400.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Pro 11-inch 512GB Wi-Fi Silver",
+      "description": "M5 chip, 11-inch display",
+      "sku": "IPAD-PRO11-512GB-WIFI-SIL",
+      "price": "1400.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Pro 11-inch 512GB Wi-Fi + Cellular Space Black",
+      "description": "M5 chip, 11-inch display",
+      "sku": "IPAD-PRO11-512GB-CELL-SPABLA",
+      "price": "1600.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Pro 11-inch 512GB Wi-Fi + Cellular Silver",
+      "description": "M5 chip, 11-inch display",
+      "sku": "IPAD-PRO11-512GB-CELL-SIL",
+      "price": "1600.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Pro 11-inch 1TB Wi-Fi Space Black",
+      "description": "M5 chip, 11-inch display",
+      "sku": "IPAD-PRO11-1TB-WIFI-SPABLA",
+      "price": "1800.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Pro 11-inch 1TB Wi-Fi Silver",
+      "description": "M5 chip, 11-inch display",
+      "sku": "IPAD-PRO11-1TB-WIFI-SIL",
+      "price": "1800.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Pro 11-inch 1TB Wi-Fi + Cellular Space Black",
+      "description": "M5 chip, 11-inch display",
+      "sku": "IPAD-PRO11-1TB-CELL-SPABLA",
+      "price": "2000.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Pro 11-inch 1TB Wi-Fi + Cellular Silver",
+      "description": "M5 chip, 11-inch display",
+      "sku": "IPAD-PRO11-1TB-CELL-SIL",
+      "price": "2000.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Pro 11-inch 2TB Wi-Fi Space Black",
+      "description": "M5 chip, 11-inch display",
+      "sku": "IPAD-PRO11-2TB-WIFI-SPABLA",
+      "price": "2200.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Pro 11-inch 2TB Wi-Fi Silver",
+      "description": "M5 chip, 11-inch display",
+      "sku": "IPAD-PRO11-2TB-WIFI-SIL",
+      "price": "2200.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Pro 11-inch 2TB Wi-Fi + Cellular Space Black",
+      "description": "M5 chip, 11-inch display",
+      "sku": "IPAD-PRO11-2TB-CELL-SPABLA",
+      "price": "2400.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Pro 11-inch 2TB Wi-Fi + Cellular Silver",
+      "description": "M5 chip, 11-inch display",
+      "sku": "IPAD-PRO11-2TB-CELL-SIL",
+      "price": "2400.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Pro 13-inch 256GB Wi-Fi Space Black",
+      "description": "M5 chip, 13-inch display",
+      "sku": "IPAD-PRO13-256GB-WIFI-SPABLA",
+      "price": "1500.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Pro 13-inch 256GB Wi-Fi Silver",
+      "description": "M5 chip, 13-inch display",
+      "sku": "IPAD-PRO13-256GB-WIFI-SIL",
+      "price": "1500.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Pro 13-inch 256GB Wi-Fi + Cellular Space Black",
+      "description": "M5 chip, 13-inch display",
+      "sku": "IPAD-PRO13-256GB-CELL-SPABLA",
+      "price": "1700.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Pro 13-inch 256GB Wi-Fi + Cellular Silver",
+      "description": "M5 chip, 13-inch display",
+      "sku": "IPAD-PRO13-256GB-CELL-SIL",
+      "price": "1700.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Pro 13-inch 512GB Wi-Fi Space Black",
+      "description": "M5 chip, 13-inch display",
+      "sku": "IPAD-PRO13-512GB-WIFI-SPABLA",
+      "price": "1700.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Pro 13-inch 512GB Wi-Fi Silver",
+      "description": "M5 chip, 13-inch display",
+      "sku": "IPAD-PRO13-512GB-WIFI-SIL",
+      "price": "1700.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Pro 13-inch 512GB Wi-Fi + Cellular Space Black",
+      "description": "M5 chip, 13-inch display",
+      "sku": "IPAD-PRO13-512GB-CELL-SPABLA",
+      "price": "1900.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Pro 13-inch 512GB Wi-Fi + Cellular Silver",
+      "description": "M5 chip, 13-inch display",
+      "sku": "IPAD-PRO13-512GB-CELL-SIL",
+      "price": "1900.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Pro 13-inch 1TB Wi-Fi Space Black",
+      "description": "M5 chip, 13-inch display",
+      "sku": "IPAD-PRO13-1TB-WIFI-SPABLA",
+      "price": "2100.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Pro 13-inch 1TB Wi-Fi Silver",
+      "description": "M5 chip, 13-inch display",
+      "sku": "IPAD-PRO13-1TB-WIFI-SIL",
+      "price": "2100.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Pro 13-inch 1TB Wi-Fi + Cellular Space Black",
+      "description": "M5 chip, 13-inch display",
+      "sku": "IPAD-PRO13-1TB-CELL-SPABLA",
+      "price": "2300.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Pro 13-inch 1TB Wi-Fi + Cellular Silver",
+      "description": "M5 chip, 13-inch display",
+      "sku": "IPAD-PRO13-1TB-CELL-SIL",
+      "price": "2300.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Pro 13-inch 2TB Wi-Fi Space Black",
+      "description": "M5 chip, 13-inch display",
+      "sku": "IPAD-PRO13-2TB-WIFI-SPABLA",
+      "price": "2500.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Pro 13-inch 2TB Wi-Fi Silver",
+      "description": "M5 chip, 13-inch display",
+      "sku": "IPAD-PRO13-2TB-WIFI-SIL",
+      "price": "2500.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Pro 13-inch 2TB Wi-Fi + Cellular Space Black",
+      "description": "M5 chip, 13-inch display",
+      "sku": "IPAD-PRO13-2TB-CELL-SPABLA",
+      "price": "2700.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Pro 13-inch 2TB Wi-Fi + Cellular Silver",
+      "description": "M5 chip, 13-inch display",
+      "sku": "IPAD-PRO13-2TB-CELL-SIL",
+      "price": "2700.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 11-inch 128GB Wi-Fi Space Gray",
+      "description": "M4 chip, 11-inch display",
+      "sku": "IPAD-AIR11-128GB-WIFI-SPAGRA",
+      "price": "700.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 11-inch 128GB Wi-Fi Blue",
+      "description": "M4 chip, 11-inch display",
+      "sku": "IPAD-AIR11-128GB-WIFI-BLU",
+      "price": "700.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 11-inch 128GB Wi-Fi Purple",
+      "description": "M4 chip, 11-inch display",
+      "sku": "IPAD-AIR11-128GB-WIFI-PUR",
+      "price": "700.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 11-inch 128GB Wi-Fi Starlight",
+      "description": "M4 chip, 11-inch display",
+      "sku": "IPAD-AIR11-128GB-WIFI-STA",
+      "price": "700.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 11-inch 128GB Wi-Fi + Cellular Space Gray",
+      "description": "M4 chip, 11-inch display",
+      "sku": "IPAD-AIR11-128GB-CELL-SPAGRA",
+      "price": "900.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 11-inch 128GB Wi-Fi + Cellular Blue",
+      "description": "M4 chip, 11-inch display",
+      "sku": "IPAD-AIR11-128GB-CELL-BLU",
+      "price": "900.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 11-inch 128GB Wi-Fi + Cellular Purple",
+      "description": "M4 chip, 11-inch display",
+      "sku": "IPAD-AIR11-128GB-CELL-PUR",
+      "price": "900.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 11-inch 128GB Wi-Fi + Cellular Starlight",
+      "description": "M4 chip, 11-inch display",
+      "sku": "IPAD-AIR11-128GB-CELL-STA",
+      "price": "900.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 11-inch 256GB Wi-Fi Space Gray",
+      "description": "M4 chip, 11-inch display",
+      "sku": "IPAD-AIR11-256GB-WIFI-SPAGRA",
+      "price": "800.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 11-inch 256GB Wi-Fi Blue",
+      "description": "M4 chip, 11-inch display",
+      "sku": "IPAD-AIR11-256GB-WIFI-BLU",
+      "price": "800.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 11-inch 256GB Wi-Fi Purple",
+      "description": "M4 chip, 11-inch display",
+      "sku": "IPAD-AIR11-256GB-WIFI-PUR",
+      "price": "800.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 11-inch 256GB Wi-Fi Starlight",
+      "description": "M4 chip, 11-inch display",
+      "sku": "IPAD-AIR11-256GB-WIFI-STA",
+      "price": "800.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 11-inch 256GB Wi-Fi + Cellular Space Gray",
+      "description": "M4 chip, 11-inch display",
+      "sku": "IPAD-AIR11-256GB-CELL-SPAGRA",
+      "price": "1000.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 11-inch 256GB Wi-Fi + Cellular Blue",
+      "description": "M4 chip, 11-inch display",
+      "sku": "IPAD-AIR11-256GB-CELL-BLU",
+      "price": "1000.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 11-inch 256GB Wi-Fi + Cellular Purple",
+      "description": "M4 chip, 11-inch display",
+      "sku": "IPAD-AIR11-256GB-CELL-PUR",
+      "price": "1000.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 11-inch 256GB Wi-Fi + Cellular Starlight",
+      "description": "M4 chip, 11-inch display",
+      "sku": "IPAD-AIR11-256GB-CELL-STA",
+      "price": "1000.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 11-inch 512GB Wi-Fi Space Gray",
+      "description": "M4 chip, 11-inch display",
+      "sku": "IPAD-AIR11-512GB-WIFI-SPAGRA",
+      "price": "1000.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 11-inch 512GB Wi-Fi Blue",
+      "description": "M4 chip, 11-inch display",
+      "sku": "IPAD-AIR11-512GB-WIFI-BLU",
+      "price": "1000.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 11-inch 512GB Wi-Fi Purple",
+      "description": "M4 chip, 11-inch display",
+      "sku": "IPAD-AIR11-512GB-WIFI-PUR",
+      "price": "1000.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 11-inch 512GB Wi-Fi Starlight",
+      "description": "M4 chip, 11-inch display",
+      "sku": "IPAD-AIR11-512GB-WIFI-STA",
+      "price": "1000.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 11-inch 512GB Wi-Fi + Cellular Space Gray",
+      "description": "M4 chip, 11-inch display",
+      "sku": "IPAD-AIR11-512GB-CELL-SPAGRA",
+      "price": "1200.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 11-inch 512GB Wi-Fi + Cellular Blue",
+      "description": "M4 chip, 11-inch display",
+      "sku": "IPAD-AIR11-512GB-CELL-BLU",
+      "price": "1200.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 11-inch 512GB Wi-Fi + Cellular Purple",
+      "description": "M4 chip, 11-inch display",
+      "sku": "IPAD-AIR11-512GB-CELL-PUR",
+      "price": "1200.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 11-inch 512GB Wi-Fi + Cellular Starlight",
+      "description": "M4 chip, 11-inch display",
+      "sku": "IPAD-AIR11-512GB-CELL-STA",
+      "price": "1200.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 11-inch 1TB Wi-Fi Space Gray",
+      "description": "M4 chip, 11-inch display",
+      "sku": "IPAD-AIR11-1TB-WIFI-SPAGRA",
+      "price": "1200.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 11-inch 1TB Wi-Fi Blue",
+      "description": "M4 chip, 11-inch display",
+      "sku": "IPAD-AIR11-1TB-WIFI-BLU",
+      "price": "1200.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 11-inch 1TB Wi-Fi Purple",
+      "description": "M4 chip, 11-inch display",
+      "sku": "IPAD-AIR11-1TB-WIFI-PUR",
+      "price": "1200.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 11-inch 1TB Wi-Fi Starlight",
+      "description": "M4 chip, 11-inch display",
+      "sku": "IPAD-AIR11-1TB-WIFI-STA",
+      "price": "1200.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 11-inch 1TB Wi-Fi + Cellular Space Gray",
+      "description": "M4 chip, 11-inch display",
+      "sku": "IPAD-AIR11-1TB-CELL-SPAGRA",
+      "price": "1400.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 11-inch 1TB Wi-Fi + Cellular Blue",
+      "description": "M4 chip, 11-inch display",
+      "sku": "IPAD-AIR11-1TB-CELL-BLU",
+      "price": "1400.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 11-inch 1TB Wi-Fi + Cellular Purple",
+      "description": "M4 chip, 11-inch display",
+      "sku": "IPAD-AIR11-1TB-CELL-PUR",
+      "price": "1400.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 11-inch 1TB Wi-Fi + Cellular Starlight",
+      "description": "M4 chip, 11-inch display",
+      "sku": "IPAD-AIR11-1TB-CELL-STA",
+      "price": "1400.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 13-inch 128GB Wi-Fi Space Gray",
+      "description": "M4 chip, 13-inch display",
+      "sku": "IPAD-AIR13-128GB-WIFI-SPAGRA",
+      "price": "900.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 13-inch 128GB Wi-Fi Blue",
+      "description": "M4 chip, 13-inch display",
+      "sku": "IPAD-AIR13-128GB-WIFI-BLU",
+      "price": "900.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 13-inch 128GB Wi-Fi Purple",
+      "description": "M4 chip, 13-inch display",
+      "sku": "IPAD-AIR13-128GB-WIFI-PUR",
+      "price": "900.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 13-inch 128GB Wi-Fi Starlight",
+      "description": "M4 chip, 13-inch display",
+      "sku": "IPAD-AIR13-128GB-WIFI-STA",
+      "price": "900.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 13-inch 128GB Wi-Fi + Cellular Space Gray",
+      "description": "M4 chip, 13-inch display",
+      "sku": "IPAD-AIR13-128GB-CELL-SPAGRA",
+      "price": "1100.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 13-inch 128GB Wi-Fi + Cellular Blue",
+      "description": "M4 chip, 13-inch display",
+      "sku": "IPAD-AIR13-128GB-CELL-BLU",
+      "price": "1100.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 13-inch 128GB Wi-Fi + Cellular Purple",
+      "description": "M4 chip, 13-inch display",
+      "sku": "IPAD-AIR13-128GB-CELL-PUR",
+      "price": "1100.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 13-inch 128GB Wi-Fi + Cellular Starlight",
+      "description": "M4 chip, 13-inch display",
+      "sku": "IPAD-AIR13-128GB-CELL-STA",
+      "price": "1100.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 13-inch 256GB Wi-Fi Space Gray",
+      "description": "M4 chip, 13-inch display",
+      "sku": "IPAD-AIR13-256GB-WIFI-SPAGRA",
+      "price": "1000.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 13-inch 256GB Wi-Fi Blue",
+      "description": "M4 chip, 13-inch display",
+      "sku": "IPAD-AIR13-256GB-WIFI-BLU",
+      "price": "1000.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 13-inch 256GB Wi-Fi Purple",
+      "description": "M4 chip, 13-inch display",
+      "sku": "IPAD-AIR13-256GB-WIFI-PUR",
+      "price": "1000.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 13-inch 256GB Wi-Fi Starlight",
+      "description": "M4 chip, 13-inch display",
+      "sku": "IPAD-AIR13-256GB-WIFI-STA",
+      "price": "1000.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 13-inch 256GB Wi-Fi + Cellular Space Gray",
+      "description": "M4 chip, 13-inch display",
+      "sku": "IPAD-AIR13-256GB-CELL-SPAGRA",
+      "price": "1200.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 13-inch 256GB Wi-Fi + Cellular Blue",
+      "description": "M4 chip, 13-inch display",
+      "sku": "IPAD-AIR13-256GB-CELL-BLU",
+      "price": "1200.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 13-inch 256GB Wi-Fi + Cellular Purple",
+      "description": "M4 chip, 13-inch display",
+      "sku": "IPAD-AIR13-256GB-CELL-PUR",
+      "price": "1200.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 13-inch 256GB Wi-Fi + Cellular Starlight",
+      "description": "M4 chip, 13-inch display",
+      "sku": "IPAD-AIR13-256GB-CELL-STA",
+      "price": "1200.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 13-inch 512GB Wi-Fi Space Gray",
+      "description": "M4 chip, 13-inch display",
+      "sku": "IPAD-AIR13-512GB-WIFI-SPAGRA",
+      "price": "1200.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 13-inch 512GB Wi-Fi Blue",
+      "description": "M4 chip, 13-inch display",
+      "sku": "IPAD-AIR13-512GB-WIFI-BLU",
+      "price": "1200.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 13-inch 512GB Wi-Fi Purple",
+      "description": "M4 chip, 13-inch display",
+      "sku": "IPAD-AIR13-512GB-WIFI-PUR",
+      "price": "1200.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 13-inch 512GB Wi-Fi Starlight",
+      "description": "M4 chip, 13-inch display",
+      "sku": "IPAD-AIR13-512GB-WIFI-STA",
+      "price": "1200.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 13-inch 512GB Wi-Fi + Cellular Space Gray",
+      "description": "M4 chip, 13-inch display",
+      "sku": "IPAD-AIR13-512GB-CELL-SPAGRA",
+      "price": "1400.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 13-inch 512GB Wi-Fi + Cellular Blue",
+      "description": "M4 chip, 13-inch display",
+      "sku": "IPAD-AIR13-512GB-CELL-BLU",
+      "price": "1400.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 13-inch 512GB Wi-Fi + Cellular Purple",
+      "description": "M4 chip, 13-inch display",
+      "sku": "IPAD-AIR13-512GB-CELL-PUR",
+      "price": "1400.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 13-inch 512GB Wi-Fi + Cellular Starlight",
+      "description": "M4 chip, 13-inch display",
+      "sku": "IPAD-AIR13-512GB-CELL-STA",
+      "price": "1400.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 13-inch 1TB Wi-Fi Space Gray",
+      "description": "M4 chip, 13-inch display",
+      "sku": "IPAD-AIR13-1TB-WIFI-SPAGRA",
+      "price": "1400.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 13-inch 1TB Wi-Fi Blue",
+      "description": "M4 chip, 13-inch display",
+      "sku": "IPAD-AIR13-1TB-WIFI-BLU",
+      "price": "1400.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 13-inch 1TB Wi-Fi Purple",
+      "description": "M4 chip, 13-inch display",
+      "sku": "IPAD-AIR13-1TB-WIFI-PUR",
+      "price": "1400.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 13-inch 1TB Wi-Fi Starlight",
+      "description": "M4 chip, 13-inch display",
+      "sku": "IPAD-AIR13-1TB-WIFI-STA",
+      "price": "1400.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 13-inch 1TB Wi-Fi + Cellular Space Gray",
+      "description": "M4 chip, 13-inch display",
+      "sku": "IPAD-AIR13-1TB-CELL-SPAGRA",
+      "price": "1600.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 13-inch 1TB Wi-Fi + Cellular Blue",
+      "description": "M4 chip, 13-inch display",
+      "sku": "IPAD-AIR13-1TB-CELL-BLU",
+      "price": "1600.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 13-inch 1TB Wi-Fi + Cellular Purple",
+      "description": "M4 chip, 13-inch display",
+      "sku": "IPAD-AIR13-1TB-CELL-PUR",
+      "price": "1600.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad Air 13-inch 1TB Wi-Fi + Cellular Starlight",
+      "description": "M4 chip, 13-inch display",
+      "sku": "IPAD-AIR13-1TB-CELL-STA",
+      "price": "1600.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad mini 8.5-inch 128GB Wi-Fi Midnight",
+      "description": "A20 Pro chip, 8.5-inch display",
+      "sku": "IPAD-MINI85-128GB-WIFI-MID",
+      "price": "700.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad mini 8.5-inch 128GB Wi-Fi Starlight",
+      "description": "A20 Pro chip, 8.5-inch display",
+      "sku": "IPAD-MINI85-128GB-WIFI-STA",
+      "price": "700.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad mini 8.5-inch 128GB Wi-Fi + Cellular Midnight",
+      "description": "A20 Pro chip, 8.5-inch display",
+      "sku": "IPAD-MINI85-128GB-CELL-MID",
+      "price": "800.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad mini 8.5-inch 128GB Wi-Fi + Cellular Starlight",
+      "description": "A20 Pro chip, 8.5-inch display",
+      "sku": "IPAD-MINI85-128GB-CELL-STA",
+      "price": "800.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad mini 8.5-inch 256GB Wi-Fi Midnight",
+      "description": "A20 Pro chip, 8.5-inch display",
+      "sku": "IPAD-MINI85-256GB-WIFI-MID",
+      "price": "800.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad mini 8.5-inch 256GB Wi-Fi Starlight",
+      "description": "A20 Pro chip, 8.5-inch display",
+      "sku": "IPAD-MINI85-256GB-WIFI-STA",
+      "price": "800.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad mini 8.5-inch 256GB Wi-Fi + Cellular Midnight",
+      "description": "A20 Pro chip, 8.5-inch display",
+      "sku": "IPAD-MINI85-256GB-CELL-MID",
+      "price": "900.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad mini 8.5-inch 256GB Wi-Fi + Cellular Starlight",
+      "description": "A20 Pro chip, 8.5-inch display",
+      "sku": "IPAD-MINI85-256GB-CELL-STA",
+      "price": "900.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad mini 8.5-inch 512GB Wi-Fi Midnight",
+      "description": "A20 Pro chip, 8.5-inch display",
+      "sku": "IPAD-MINI85-512GB-WIFI-MID",
+      "price": "1000.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad mini 8.5-inch 512GB Wi-Fi Starlight",
+      "description": "A20 Pro chip, 8.5-inch display",
+      "sku": "IPAD-MINI85-512GB-WIFI-STA",
+      "price": "1000.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad mini 8.5-inch 512GB Wi-Fi + Cellular Midnight",
+      "description": "A20 Pro chip, 8.5-inch display",
+      "sku": "IPAD-MINI85-512GB-CELL-MID",
+      "price": "1100.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad mini 8.5-inch 512GB Wi-Fi + Cellular Starlight",
+      "description": "A20 Pro chip, 8.5-inch display",
+      "sku": "IPAD-MINI85-512GB-CELL-STA",
+      "price": "1100.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad 11-inch 128GB Wi-Fi Blue",
+      "description": "A16 chip, 11-inch display",
+      "sku": "IPAD-STD11-128GB-WIFI-BLU",
+      "price": "400.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad 11-inch 128GB Wi-Fi Pink",
+      "description": "A16 chip, 11-inch display",
+      "sku": "IPAD-STD11-128GB-WIFI-PIN",
+      "price": "400.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad 11-inch 128GB Wi-Fi Yellow",
+      "description": "A16 chip, 11-inch display",
+      "sku": "IPAD-STD11-128GB-WIFI-YEL",
+      "price": "400.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad 11-inch 128GB Wi-Fi Silver",
+      "description": "A16 chip, 11-inch display",
+      "sku": "IPAD-STD11-128GB-WIFI-SIL",
+      "price": "400.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad 11-inch 128GB Wi-Fi + Cellular Blue",
+      "description": "A16 chip, 11-inch display",
+      "sku": "IPAD-STD11-128GB-CELL-BLU",
+      "price": "600.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad 11-inch 128GB Wi-Fi + Cellular Pink",
+      "description": "A16 chip, 11-inch display",
+      "sku": "IPAD-STD11-128GB-CELL-PIN",
+      "price": "600.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad 11-inch 128GB Wi-Fi + Cellular Yellow",
+      "description": "A16 chip, 11-inch display",
+      "sku": "IPAD-STD11-128GB-CELL-YEL",
+      "price": "600.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad 11-inch 128GB Wi-Fi + Cellular Silver",
+      "description": "A16 chip, 11-inch display",
+      "sku": "IPAD-STD11-128GB-CELL-SIL",
+      "price": "600.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad 11-inch 256GB Wi-Fi Blue",
+      "description": "A16 chip, 11-inch display",
+      "sku": "IPAD-STD11-256GB-WIFI-BLU",
+      "price": "500.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad 11-inch 256GB Wi-Fi Pink",
+      "description": "A16 chip, 11-inch display",
+      "sku": "IPAD-STD11-256GB-WIFI-PIN",
+      "price": "500.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad 11-inch 256GB Wi-Fi Yellow",
+      "description": "A16 chip, 11-inch display",
+      "sku": "IPAD-STD11-256GB-WIFI-YEL",
+      "price": "500.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad 11-inch 256GB Wi-Fi Silver",
+      "description": "A16 chip, 11-inch display",
+      "sku": "IPAD-STD11-256GB-WIFI-SIL",
+      "price": "500.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad 11-inch 256GB Wi-Fi + Cellular Blue",
+      "description": "A16 chip, 11-inch display",
+      "sku": "IPAD-STD11-256GB-CELL-BLU",
+      "price": "700.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad 11-inch 256GB Wi-Fi + Cellular Pink",
+      "description": "A16 chip, 11-inch display",
+      "sku": "IPAD-STD11-256GB-CELL-PIN",
+      "price": "700.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad 11-inch 256GB Wi-Fi + Cellular Yellow",
+      "description": "A16 chip, 11-inch display",
+      "sku": "IPAD-STD11-256GB-CELL-YEL",
+      "price": "700.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad 11-inch 256GB Wi-Fi + Cellular Silver",
+      "description": "A16 chip, 11-inch display",
+      "sku": "IPAD-STD11-256GB-CELL-SIL",
+      "price": "700.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad 11-inch 512GB Wi-Fi Blue",
+      "description": "A16 chip, 11-inch display",
+      "sku": "IPAD-STD11-512GB-WIFI-BLU",
+      "price": "700.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad 11-inch 512GB Wi-Fi Pink",
+      "description": "A16 chip, 11-inch display",
+      "sku": "IPAD-STD11-512GB-WIFI-PIN",
+      "price": "700.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad 11-inch 512GB Wi-Fi Yellow",
+      "description": "A16 chip, 11-inch display",
+      "sku": "IPAD-STD11-512GB-WIFI-YEL",
+      "price": "700.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad 11-inch 512GB Wi-Fi Silver",
+      "description": "A16 chip, 11-inch display",
+      "sku": "IPAD-STD11-512GB-WIFI-SIL",
+      "price": "700.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad 11-inch 512GB Wi-Fi + Cellular Blue",
+      "description": "A16 chip, 11-inch display",
+      "sku": "IPAD-STD11-512GB-CELL-BLU",
+      "price": "900.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad 11-inch 512GB Wi-Fi + Cellular Pink",
+      "description": "A16 chip, 11-inch display",
+      "sku": "IPAD-STD11-512GB-CELL-PIN",
+      "price": "900.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad 11-inch 512GB Wi-Fi + Cellular Yellow",
+      "description": "A16 chip, 11-inch display",
+      "sku": "IPAD-STD11-512GB-CELL-YEL",
+      "price": "900.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "iPad 11-inch 512GB Wi-Fi + Cellular Silver",
+      "description": "A16 chip, 11-inch display",
+      "sku": "IPAD-STD11-512GB-CELL-SIL",
+      "price": "900.00",
+      "is_active": true,
+      "categories": [
+        "iPad"
+      ]
+    },
+    {
+      "product_name": "MacBook Neo A18 Pro 8GB 256GB Silver",
+      "description": "A18 Pro chip, 8GB memory, 256GB storage",
+      "sku": "MAC-NEO-A18PRO-8GB-256GB-SIL",
+      "price": "700.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Neo A18 Pro 8GB 256GB Blush",
+      "description": "A18 Pro chip, 8GB memory, 256GB storage",
+      "sku": "MAC-NEO-A18PRO-8GB-256GB-BLU",
+      "price": "700.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Neo A18 Pro 8GB 256GB Citrus",
+      "description": "A18 Pro chip, 8GB memory, 256GB storage",
+      "sku": "MAC-NEO-A18PRO-8GB-256GB-CIT",
+      "price": "700.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Neo A18 Pro 8GB 256GB Indigo",
+      "description": "A18 Pro chip, 8GB memory, 256GB storage",
+      "sku": "MAC-NEO-A18PRO-8GB-256GB-IND",
+      "price": "700.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Neo A18 Pro 8GB 512GB Silver",
+      "description": "A18 Pro chip, 8GB memory, 512GB storage",
+      "sku": "MAC-NEO-A18PRO-8GB-512GB-SIL",
+      "price": "800.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Neo A18 Pro 8GB 512GB Blush",
+      "description": "A18 Pro chip, 8GB memory, 512GB storage",
+      "sku": "MAC-NEO-A18PRO-8GB-512GB-BLU",
+      "price": "800.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Neo A18 Pro 8GB 512GB Citrus",
+      "description": "A18 Pro chip, 8GB memory, 512GB storage",
+      "sku": "MAC-NEO-A18PRO-8GB-512GB-CIT",
+      "price": "800.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Neo A18 Pro 8GB 512GB Indigo",
+      "description": "A18 Pro chip, 8GB memory, 512GB storage",
+      "sku": "MAC-NEO-A18PRO-8GB-512GB-IND",
+      "price": "800.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Air 13-inch M5 16GB 512GB Sky Blue",
+      "description": "M5 chip, 16GB memory, 512GB storage",
+      "sku": "MAC-AIR13-M5-16GB-512GB-SKYBLU",
+      "price": "1300.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Air 13-inch M5 16GB 512GB Silver",
+      "description": "M5 chip, 16GB memory, 512GB storage",
+      "sku": "MAC-AIR13-M5-16GB-512GB-SIL",
+      "price": "1300.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Air 13-inch M5 16GB 512GB Starlight",
+      "description": "M5 chip, 16GB memory, 512GB storage",
+      "sku": "MAC-AIR13-M5-16GB-512GB-STA",
+      "price": "1300.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Air 13-inch M5 16GB 512GB Midnight",
+      "description": "M5 chip, 16GB memory, 512GB storage",
+      "sku": "MAC-AIR13-M5-16GB-512GB-MID",
+      "price": "1300.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Air 13-inch M5 16GB 1TB Sky Blue",
+      "description": "M5 chip, 16GB memory, 1TB storage",
+      "sku": "MAC-AIR13-M5-16GB-1TB-SKYBLU",
+      "price": "1500.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Air 13-inch M5 16GB 1TB Silver",
+      "description": "M5 chip, 16GB memory, 1TB storage",
+      "sku": "MAC-AIR13-M5-16GB-1TB-SIL",
+      "price": "1500.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Air 13-inch M5 16GB 1TB Starlight",
+      "description": "M5 chip, 16GB memory, 1TB storage",
+      "sku": "MAC-AIR13-M5-16GB-1TB-STA",
+      "price": "1500.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Air 13-inch M5 16GB 1TB Midnight",
+      "description": "M5 chip, 16GB memory, 1TB storage",
+      "sku": "MAC-AIR13-M5-16GB-1TB-MID",
+      "price": "1500.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Air 13-inch M5 24GB 1TB Sky Blue",
+      "description": "M5 chip, 24GB memory, 1TB storage",
+      "sku": "MAC-AIR13-M5-24GB-1TB-SKYBLU",
+      "price": "1700.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Air 13-inch M5 24GB 1TB Silver",
+      "description": "M5 chip, 24GB memory, 1TB storage",
+      "sku": "MAC-AIR13-M5-24GB-1TB-SIL",
+      "price": "1700.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Air 13-inch M5 24GB 1TB Starlight",
+      "description": "M5 chip, 24GB memory, 1TB storage",
+      "sku": "MAC-AIR13-M5-24GB-1TB-STA",
+      "price": "1700.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Air 13-inch M5 24GB 1TB Midnight",
+      "description": "M5 chip, 24GB memory, 1TB storage",
+      "sku": "MAC-AIR13-M5-24GB-1TB-MID",
+      "price": "1700.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Air 15-inch M5 16GB 512GB Sky Blue",
+      "description": "M5 chip, 16GB memory, 512GB storage",
+      "sku": "MAC-AIR15-M5-16GB-512GB-SKYBLU",
+      "price": "1500.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Air 15-inch M5 16GB 512GB Silver",
+      "description": "M5 chip, 16GB memory, 512GB storage",
+      "sku": "MAC-AIR15-M5-16GB-512GB-SIL",
+      "price": "1500.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Air 15-inch M5 16GB 512GB Starlight",
+      "description": "M5 chip, 16GB memory, 512GB storage",
+      "sku": "MAC-AIR15-M5-16GB-512GB-STA",
+      "price": "1500.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Air 15-inch M5 16GB 512GB Midnight",
+      "description": "M5 chip, 16GB memory, 512GB storage",
+      "sku": "MAC-AIR15-M5-16GB-512GB-MID",
+      "price": "1500.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Air 15-inch M5 16GB 1TB Sky Blue",
+      "description": "M5 chip, 16GB memory, 1TB storage",
+      "sku": "MAC-AIR15-M5-16GB-1TB-SKYBLU",
+      "price": "1700.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Air 15-inch M5 16GB 1TB Silver",
+      "description": "M5 chip, 16GB memory, 1TB storage",
+      "sku": "MAC-AIR15-M5-16GB-1TB-SIL",
+      "price": "1700.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Air 15-inch M5 16GB 1TB Starlight",
+      "description": "M5 chip, 16GB memory, 1TB storage",
+      "sku": "MAC-AIR15-M5-16GB-1TB-STA",
+      "price": "1700.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Air 15-inch M5 16GB 1TB Midnight",
+      "description": "M5 chip, 16GB memory, 1TB storage",
+      "sku": "MAC-AIR15-M5-16GB-1TB-MID",
+      "price": "1700.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Air 15-inch M5 24GB 1TB Sky Blue",
+      "description": "M5 chip, 24GB memory, 1TB storage",
+      "sku": "MAC-AIR15-M5-24GB-1TB-SKYBLU",
+      "price": "1900.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Air 15-inch M5 24GB 1TB Silver",
+      "description": "M5 chip, 24GB memory, 1TB storage",
+      "sku": "MAC-AIR15-M5-24GB-1TB-SIL",
+      "price": "1900.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Air 15-inch M5 24GB 1TB Starlight",
+      "description": "M5 chip, 24GB memory, 1TB storage",
+      "sku": "MAC-AIR15-M5-24GB-1TB-STA",
+      "price": "1900.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Air 15-inch M5 24GB 1TB Midnight",
+      "description": "M5 chip, 24GB memory, 1TB storage",
+      "sku": "MAC-AIR15-M5-24GB-1TB-MID",
+      "price": "1900.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Pro 14-inch M6 16GB 1TB Space Black",
+      "description": "M6 chip, 16GB memory, 1TB storage",
+      "sku": "MAC-PRO14-M6-16GB-1TB-SPABLA",
+      "price": "2000.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Pro 14-inch M6 16GB 1TB Silver",
+      "description": "M6 chip, 16GB memory, 1TB storage",
+      "sku": "MAC-PRO14-M6-16GB-1TB-SIL",
+      "price": "2000.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Pro 14-inch M6 24GB 1TB Space Black",
+      "description": "M6 chip, 24GB memory, 1TB storage",
+      "sku": "MAC-PRO14-M6-24GB-1TB-SPABLA",
+      "price": "2200.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Pro 14-inch M6 24GB 1TB Silver",
+      "description": "M6 chip, 24GB memory, 1TB storage",
+      "sku": "MAC-PRO14-M6-24GB-1TB-SIL",
+      "price": "2200.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Pro 14-inch M5 Pro 24GB 1TB Space Black",
+      "description": "M5 Pro chip, 24GB memory, 1TB storage",
+      "sku": "MAC-PRO14-M5PRO-24GB-1TB-SPABLA",
+      "price": "2500.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Pro 14-inch M5 Pro 24GB 1TB Silver",
+      "description": "M5 Pro chip, 24GB memory, 1TB storage",
+      "sku": "MAC-PRO14-M5PRO-24GB-1TB-SIL",
+      "price": "2500.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Pro 14-inch M5 Max 36GB 2TB Space Black",
+      "description": "M5 Max chip, 36GB memory, 2TB storage",
+      "sku": "MAC-PRO14-M5MAX-36GB-2TB-SPABLA",
+      "price": "3900.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Pro 14-inch M5 Max 36GB 2TB Silver",
+      "description": "M5 Max chip, 36GB memory, 2TB storage",
+      "sku": "MAC-PRO14-M5MAX-36GB-2TB-SIL",
+      "price": "3900.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Pro 16-inch M5 Pro 24GB 1TB Space Black",
+      "description": "M5 Pro chip, 24GB memory, 1TB storage",
+      "sku": "MAC-PRO16-M5PRO-24GB-1TB-SPABLA",
+      "price": "3000.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Pro 16-inch M5 Pro 24GB 1TB Silver",
+      "description": "M5 Pro chip, 24GB memory, 1TB storage",
+      "sku": "MAC-PRO16-M5PRO-24GB-1TB-SIL",
+      "price": "3000.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Pro 16-inch M5 Pro 48GB 1TB Space Black",
+      "description": "M5 Pro chip, 48GB memory, 1TB storage",
+      "sku": "MAC-PRO16-M5PRO-48GB-1TB-SPABLA",
+      "price": "3400.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Pro 16-inch M5 Pro 48GB 1TB Silver",
+      "description": "M5 Pro chip, 48GB memory, 1TB storage",
+      "sku": "MAC-PRO16-M5PRO-48GB-1TB-SIL",
+      "price": "3400.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Pro 16-inch M5 Max 36GB 2TB Space Black",
+      "description": "M5 Max chip, 36GB memory, 2TB storage",
+      "sku": "MAC-PRO16-M5MAX-36GB-2TB-SPABLA",
+      "price": "4200.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "MacBook Pro 16-inch M5 Max 36GB 2TB Silver",
+      "description": "M5 Max chip, 36GB memory, 2TB storage",
+      "sku": "MAC-PRO16-M5MAX-36GB-2TB-SIL",
+      "price": "4200.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "iMac 24-inch M6 16GB 256GB Blue",
+      "description": "M6 chip, 16GB memory, 256GB storage",
+      "sku": "MAC-IMAC-M6-16GB-256GB-BLU",
+      "price": "1500.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Desktops"
+      ]
+    },
+    {
+      "product_name": "iMac 24-inch M6 16GB 256GB Purple",
+      "description": "M6 chip, 16GB memory, 256GB storage",
+      "sku": "MAC-IMAC-M6-16GB-256GB-PUR",
+      "price": "1500.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Desktops"
+      ]
+    },
+    {
+      "product_name": "iMac 24-inch M6 16GB 256GB Pink",
+      "description": "M6 chip, 16GB memory, 256GB storage",
+      "sku": "MAC-IMAC-M6-16GB-256GB-PIN",
+      "price": "1500.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Desktops"
+      ]
+    },
+    {
+      "product_name": "iMac 24-inch M6 16GB 256GB Orange",
+      "description": "M6 chip, 16GB memory, 256GB storage",
+      "sku": "MAC-IMAC-M6-16GB-256GB-ORA",
+      "price": "1500.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Desktops"
+      ]
+    },
+    {
+      "product_name": "iMac 24-inch M6 16GB 256GB Yellow",
+      "description": "M6 chip, 16GB memory, 256GB storage",
+      "sku": "MAC-IMAC-M6-16GB-256GB-YEL",
+      "price": "1500.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Desktops"
+      ]
+    },
+    {
+      "product_name": "iMac 24-inch M6 16GB 256GB Green",
+      "description": "M6 chip, 16GB memory, 256GB storage",
+      "sku": "MAC-IMAC-M6-16GB-256GB-GRE",
+      "price": "1500.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Desktops"
+      ]
+    },
+    {
+      "product_name": "iMac 24-inch M6 16GB 256GB Silver",
+      "description": "M6 chip, 16GB memory, 256GB storage",
+      "sku": "MAC-IMAC-M6-16GB-256GB-SIL",
+      "price": "1500.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Desktops"
+      ]
+    },
+    {
+      "product_name": "iMac 24-inch M6 16GB 512GB Blue",
+      "description": "M6 chip, 16GB memory, 512GB storage",
+      "sku": "MAC-IMAC-M6-16GB-512GB-BLU",
+      "price": "1700.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Desktops"
+      ]
+    },
+    {
+      "product_name": "iMac 24-inch M6 16GB 512GB Purple",
+      "description": "M6 chip, 16GB memory, 512GB storage",
+      "sku": "MAC-IMAC-M6-16GB-512GB-PUR",
+      "price": "1700.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Desktops"
+      ]
+    },
+    {
+      "product_name": "iMac 24-inch M6 16GB 512GB Pink",
+      "description": "M6 chip, 16GB memory, 512GB storage",
+      "sku": "MAC-IMAC-M6-16GB-512GB-PIN",
+      "price": "1700.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Desktops"
+      ]
+    },
+    {
+      "product_name": "iMac 24-inch M6 16GB 512GB Orange",
+      "description": "M6 chip, 16GB memory, 512GB storage",
+      "sku": "MAC-IMAC-M6-16GB-512GB-ORA",
+      "price": "1700.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Desktops"
+      ]
+    },
+    {
+      "product_name": "iMac 24-inch M6 16GB 512GB Yellow",
+      "description": "M6 chip, 16GB memory, 512GB storage",
+      "sku": "MAC-IMAC-M6-16GB-512GB-YEL",
+      "price": "1700.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Desktops"
+      ]
+    },
+    {
+      "product_name": "iMac 24-inch M6 16GB 512GB Green",
+      "description": "M6 chip, 16GB memory, 512GB storage",
+      "sku": "MAC-IMAC-M6-16GB-512GB-GRE",
+      "price": "1700.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Desktops"
+      ]
+    },
+    {
+      "product_name": "iMac 24-inch M6 16GB 512GB Silver",
+      "description": "M6 chip, 16GB memory, 512GB storage",
+      "sku": "MAC-IMAC-M6-16GB-512GB-SIL",
+      "price": "1700.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Desktops"
+      ]
+    },
+    {
+      "product_name": "Mac mini M6 16GB 256GB Silver",
+      "description": "M6 chip, 16GB memory, 256GB storage",
+      "sku": "MAC-MINI-M6-16GB-256GB-SIL",
+      "price": "900.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Desktops"
+      ]
+    },
+    {
+      "product_name": "Mac mini M6 16GB 512GB Silver",
+      "description": "M6 chip, 16GB memory, 512GB storage",
+      "sku": "MAC-MINI-M6-16GB-512GB-SIL",
+      "price": "1100.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Desktops"
+      ]
+    },
+    {
+      "product_name": "Mac mini M5 Pro 24GB 512GB Silver",
+      "description": "M5 Pro chip, 24GB memory, 512GB storage",
+      "sku": "MAC-MINI-M5PRO-24GB-512GB-SIL",
+      "price": "1700.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Desktops"
+      ]
+    },
+    {
+      "product_name": "Mac Studio M5 Max 36GB 512GB Silver",
+      "description": "M5 Max chip, 36GB memory, 512GB storage",
+      "sku": "MAC-STUDIO-M5MAX-36GB-512GB-SIL",
+      "price": "2500.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Desktops"
+      ]
+    },
+    {
+      "product_name": "Mac Studio M5 Ultra 96GB 1TB Silver",
+      "description": "M5 Ultra chip, 96GB memory, 1TB storage",
+      "sku": "MAC-STUDIO-M5ULTRA-96GB-1TB-SIL",
+      "price": "5500.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Desktops"
+      ]
+    },
+    {
+      "product_name": "Apple Watch Series 12 42mm Aluminum GPS Dark Bronze",
+      "description": "42mm aluminum case, GPS",
+      "sku": "WAT-S12-ALU-42mm-GPS-DARBRO",
+      "price": "400.00",
+      "is_active": true,
+      "categories": [
+        "Apple Watch",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Apple Watch Series 12 42mm Aluminum GPS Light Gold",
+      "description": "42mm aluminum case, GPS",
+      "sku": "WAT-S12-ALU-42mm-GPS-LIGGOL",
+      "price": "400.00",
+      "is_active": true,
+      "categories": [
+        "Apple Watch",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Apple Watch Series 12 42mm Aluminum GPS Black",
+      "description": "42mm aluminum case, GPS",
+      "sku": "WAT-S12-ALU-42mm-GPS-BLA",
+      "price": "400.00",
+      "is_active": true,
+      "categories": [
+        "Apple Watch",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Apple Watch Series 12 42mm Aluminum GPS Space Gray",
+      "description": "42mm aluminum case, GPS",
+      "sku": "WAT-S12-ALU-42mm-GPS-SPAGRA",
+      "price": "400.00",
+      "is_active": true,
+      "categories": [
+        "Apple Watch",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Apple Watch Series 12 42mm Aluminum GPS + Cellular Dark Bronze",
+      "description": "42mm aluminum case, GPS + Cellular",
+      "sku": "WAT-S12-ALU-42mm-CELL-DARBRO",
+      "price": "500.00",
+      "is_active": true,
+      "categories": [
+        "Apple Watch",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Apple Watch Series 12 42mm Aluminum GPS + Cellular Light Gold",
+      "description": "42mm aluminum case, GPS + Cellular",
+      "sku": "WAT-S12-ALU-42mm-CELL-LIGGOL",
+      "price": "500.00",
+      "is_active": true,
+      "categories": [
+        "Apple Watch",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Apple Watch Series 12 42mm Aluminum GPS + Cellular Black",
+      "description": "42mm aluminum case, GPS + Cellular",
+      "sku": "WAT-S12-ALU-42mm-CELL-BLA",
+      "price": "500.00",
+      "is_active": true,
+      "categories": [
+        "Apple Watch",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Apple Watch Series 12 42mm Aluminum GPS + Cellular Space Gray",
+      "description": "42mm aluminum case, GPS + Cellular",
+      "sku": "WAT-S12-ALU-42mm-CELL-SPAGRA",
+      "price": "500.00",
+      "is_active": true,
+      "categories": [
+        "Apple Watch",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Apple Watch Series 12 46mm Aluminum GPS Dark Bronze",
+      "description": "46mm aluminum case, GPS",
+      "sku": "WAT-S12-ALU-46mm-GPS-DARBRO",
+      "price": "400.00",
+      "is_active": true,
+      "categories": [
+        "Apple Watch",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Apple Watch Series 12 46mm Aluminum GPS Light Gold",
+      "description": "46mm aluminum case, GPS",
+      "sku": "WAT-S12-ALU-46mm-GPS-LIGGOL",
+      "price": "400.00",
+      "is_active": true,
+      "categories": [
+        "Apple Watch",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Apple Watch Series 12 46mm Aluminum GPS Black",
+      "description": "46mm aluminum case, GPS",
+      "sku": "WAT-S12-ALU-46mm-GPS-BLA",
+      "price": "400.00",
+      "is_active": true,
+      "categories": [
+        "Apple Watch",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Apple Watch Series 12 46mm Aluminum GPS Space Gray",
+      "description": "46mm aluminum case, GPS",
+      "sku": "WAT-S12-ALU-46mm-GPS-SPAGRA",
+      "price": "400.00",
+      "is_active": true,
+      "categories": [
+        "Apple Watch",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Apple Watch Series 12 46mm Aluminum GPS + Cellular Dark Bronze",
+      "description": "46mm aluminum case, GPS + Cellular",
+      "sku": "WAT-S12-ALU-46mm-CELL-DARBRO",
+      "price": "500.00",
+      "is_active": true,
+      "categories": [
+        "Apple Watch",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Apple Watch Series 12 46mm Aluminum GPS + Cellular Light Gold",
+      "description": "46mm aluminum case, GPS + Cellular",
+      "sku": "WAT-S12-ALU-46mm-CELL-LIGGOL",
+      "price": "500.00",
+      "is_active": true,
+      "categories": [
+        "Apple Watch",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Apple Watch Series 12 46mm Aluminum GPS + Cellular Black",
+      "description": "46mm aluminum case, GPS + Cellular",
+      "sku": "WAT-S12-ALU-46mm-CELL-BLA",
+      "price": "500.00",
+      "is_active": true,
+      "categories": [
+        "Apple Watch",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Apple Watch Series 12 46mm Aluminum GPS + Cellular Space Gray",
+      "description": "46mm aluminum case, GPS + Cellular",
+      "sku": "WAT-S12-ALU-46mm-CELL-SPAGRA",
+      "price": "500.00",
+      "is_active": true,
+      "categories": [
+        "Apple Watch",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Apple Watch Series 12 42mm Titanium GPS + Cellular Radiant Gold",
+      "description": "42mm titanium case, GPS + Cellular",
+      "sku": "WAT-S12-TIT-42mm-CELL-RADGOL",
+      "price": "700.00",
+      "is_active": true,
+      "categories": [
+        "Apple Watch",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Apple Watch Series 12 42mm Titanium GPS + Cellular Natural",
+      "description": "42mm titanium case, GPS + Cellular",
+      "sku": "WAT-S12-TIT-42mm-CELL-NAT",
+      "price": "700.00",
+      "is_active": true,
+      "categories": [
+        "Apple Watch",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Apple Watch Series 12 46mm Titanium GPS + Cellular Radiant Gold",
+      "description": "46mm titanium case, GPS + Cellular",
+      "sku": "WAT-S12-TIT-46mm-CELL-RADGOL",
+      "price": "700.00",
+      "is_active": true,
+      "categories": [
+        "Apple Watch",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Apple Watch Series 12 46mm Titanium GPS + Cellular Natural",
+      "description": "46mm titanium case, GPS + Cellular",
+      "sku": "WAT-S12-TIT-46mm-CELL-NAT",
+      "price": "700.00",
+      "is_active": true,
+      "categories": [
+        "Apple Watch",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Apple Watch Series 12 42mm Ceramic GPS + Cellular Pearl White",
+      "description": "42mm ceramic case, GPS + Cellular",
+      "sku": "WAT-S12-CER-42mm-CELL-PEAWHI",
+      "price": "900.00",
+      "is_active": true,
+      "categories": [
+        "Apple Watch",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Apple Watch Series 12 42mm Ceramic GPS + Cellular Night Blue",
+      "description": "42mm ceramic case, GPS + Cellular",
+      "sku": "WAT-S12-CER-42mm-CELL-NIGBLU",
+      "price": "900.00",
+      "is_active": true,
+      "categories": [
+        "Apple Watch",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Apple Watch Series 12 46mm Ceramic GPS + Cellular Pearl White",
+      "description": "46mm ceramic case, GPS + Cellular",
+      "sku": "WAT-S12-CER-46mm-CELL-PEAWHI",
+      "price": "900.00",
+      "is_active": true,
+      "categories": [
+        "Apple Watch",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Apple Watch Series 12 46mm Ceramic GPS + Cellular Night Blue",
+      "description": "46mm ceramic case, GPS + Cellular",
+      "sku": "WAT-S12-CER-46mm-CELL-NIGBLU",
+      "price": "900.00",
+      "is_active": true,
+      "categories": [
+        "Apple Watch",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Apple Watch Ultra 4 49mm Titanium GPS + Cellular Natural",
+      "description": "49mm titanium case, GPS + Cellular",
+      "sku": "WAT-U4-TIT-49mm-CELL-NAT",
+      "price": "800.00",
+      "is_active": true,
+      "categories": [
+        "Apple Watch",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Apple Watch Ultra 4 49mm Titanium GPS + Cellular Black",
+      "description": "49mm titanium case, GPS + Cellular",
+      "sku": "WAT-U4-TIT-49mm-CELL-BLA",
+      "price": "800.00",
+      "is_active": true,
+      "categories": [
+        "Apple Watch",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Apple Watch SE 3 40mm Aluminum GPS Midnight",
+      "description": "40mm aluminum case, GPS",
+      "sku": "WAT-SE3-ALU-40mm-GPS-MID",
+      "price": "200.00",
+      "is_active": true,
+      "categories": [
+        "Apple Watch",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Apple Watch SE 3 40mm Aluminum GPS Starlight",
+      "description": "40mm aluminum case, GPS",
+      "sku": "WAT-SE3-ALU-40mm-GPS-STA",
+      "price": "200.00",
+      "is_active": true,
+      "categories": [
+        "Apple Watch",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Apple Watch SE 3 40mm Aluminum GPS + Cellular Midnight",
+      "description": "40mm aluminum case, GPS + Cellular",
+      "sku": "WAT-SE3-ALU-40mm-CELL-MID",
+      "price": "300.00",
+      "is_active": true,
+      "categories": [
+        "Apple Watch",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Apple Watch SE 3 40mm Aluminum GPS + Cellular Starlight",
+      "description": "40mm aluminum case, GPS + Cellular",
+      "sku": "WAT-SE3-ALU-40mm-CELL-STA",
+      "price": "300.00",
+      "is_active": true,
+      "categories": [
+        "Apple Watch",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Apple Watch SE 3 44mm Aluminum GPS Midnight",
+      "description": "44mm aluminum case, GPS",
+      "sku": "WAT-SE3-ALU-44mm-GPS-MID",
+      "price": "300.00",
+      "is_active": true,
+      "categories": [
+        "Apple Watch",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Apple Watch SE 3 44mm Aluminum GPS Starlight",
+      "description": "44mm aluminum case, GPS",
+      "sku": "WAT-SE3-ALU-44mm-GPS-STA",
+      "price": "300.00",
+      "is_active": true,
+      "categories": [
+        "Apple Watch",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Apple Watch SE 3 44mm Aluminum GPS + Cellular Midnight",
+      "description": "44mm aluminum case, GPS + Cellular",
+      "sku": "WAT-SE3-ALU-44mm-CELL-MID",
+      "price": "300.00",
+      "is_active": true,
+      "categories": [
+        "Apple Watch",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Apple Watch SE 3 44mm Aluminum GPS + Cellular Starlight",
+      "description": "44mm aluminum case, GPS + Cellular",
+      "sku": "WAT-SE3-ALU-44mm-CELL-STA",
+      "price": "300.00",
+      "is_active": true,
+      "categories": [
+        "Apple Watch",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "AirPods 5",
+      "description": "Open-ear wireless earbuds",
+      "sku": "AUD-AP5",
+      "price": "100.00",
+      "is_active": true,
+      "categories": [
+        "Audio",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "AirPods 5 with Wireless Charging Case",
+      "description": "Open-ear wireless earbuds",
+      "sku": "AUD-AP5-WC",
+      "price": "100.00",
+      "is_active": true,
+      "categories": [
+        "Audio",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "AirPods Pro 3",
+      "description": "In-ear earbuds with noise cancellation",
+      "sku": "AUD-APP3",
+      "price": "200.00",
+      "is_active": true,
+      "categories": [
+        "Audio",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "AirPods Max 2 Midnight",
+      "description": "Over-ear headphones",
+      "sku": "AUD-MAX2-MID",
+      "price": "500.00",
+      "is_active": true,
+      "categories": [
+        "Audio",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "AirPods Max 2 Starlight",
+      "description": "Over-ear headphones",
+      "sku": "AUD-MAX2-STA",
+      "price": "500.00",
+      "is_active": true,
+      "categories": [
+        "Audio",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "AirPods Max 2 Blue",
+      "description": "Over-ear headphones",
+      "sku": "AUD-MAX2-BLU",
+      "price": "500.00",
+      "is_active": true,
+      "categories": [
+        "Audio",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "AirPods Max 2 Purple",
+      "description": "Over-ear headphones",
+      "sku": "AUD-MAX2-PUR",
+      "price": "500.00",
+      "is_active": true,
+      "categories": [
+        "Audio",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "AirPods Max 2 Orange",
+      "description": "Over-ear headphones",
+      "sku": "AUD-MAX2-ORA",
+      "price": "500.00",
+      "is_active": true,
+      "categories": [
+        "Audio",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "HomePod 2nd generation Midnight",
+      "description": "Smart speaker",
+      "sku": "HOME-HP2-MID",
+      "price": "300.00",
+      "is_active": true,
+      "categories": [
+        "Audio",
+        "TV and Home"
+      ]
+    },
+    {
+      "product_name": "HomePod 2nd generation White",
+      "description": "Smart speaker",
+      "sku": "HOME-HP2-WHI",
+      "price": "300.00",
+      "is_active": true,
+      "categories": [
+        "Audio",
+        "TV and Home"
+      ]
+    },
+    {
+      "product_name": "HomePod mini 2 Midnight",
+      "description": "Compact smart speaker",
+      "sku": "HOME-HPM2-MID",
+      "price": "100.00",
+      "is_active": true,
+      "categories": [
+        "Audio",
+        "TV and Home"
+      ]
+    },
+    {
+      "product_name": "HomePod mini 2 White",
+      "description": "Compact smart speaker",
+      "sku": "HOME-HPM2-WHI",
+      "price": "100.00",
+      "is_active": true,
+      "categories": [
+        "Audio",
+        "TV and Home"
+      ]
+    },
+    {
+      "product_name": "Apple TV 4K 4th generation",
+      "description": "Streaming box",
+      "sku": "HOME-ATV4K",
+      "price": "300.00",
+      "is_active": true,
+      "categories": [
+        "TV and Home"
+      ]
+    },
+    {
+      "product_name": "Apple HomeView",
+      "description": "Smart home display",
+      "sku": "HOME-VIEW",
+      "price": "300.00",
+      "is_active": true,
+      "categories": [
+        "TV and Home"
+      ]
+    },
+    {
+      "product_name": "Apple Vision Pro M5 256GB",
+      "description": "Spatial computer",
+      "sku": "VIS-PRO-256GB",
+      "price": "3700.00",
+      "is_active": true,
+      "categories": [
+        "Vision",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Apple Vision Pro M5 512GB",
+      "description": "Spatial computer",
+      "sku": "VIS-PRO-512GB",
+      "price": "3900.00",
+      "is_active": true,
+      "categories": [
+        "Vision",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Apple Vision Pro M5 1TB",
+      "description": "Spatial computer",
+      "sku": "VIS-PRO-1TB",
+      "price": "4200.00",
+      "is_active": true,
+      "categories": [
+        "Vision",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Studio Display",
+      "description": "Desktop display",
+      "sku": "DSP-STUDIO",
+      "price": "1600.00",
+      "is_active": true,
+      "categories": [
+        "Displays"
+      ]
+    },
+    {
+      "product_name": "Studio Display XDR",
+      "description": "Professional XDR desktop display",
+      "sku": "DSP-XDR",
+      "price": "3300.00",
+      "is_active": true,
+      "categories": [
+        "Displays"
+      ]
+    },
+    {
+      "product_name": "AirTag 1 Pack",
+      "description": "Item tracker",
+      "sku": "ACC-AIRTAG-1",
+      "price": "100.00",
+      "is_active": true,
+      "categories": [
+        "Accessories"
+      ]
+    },
+    {
+      "product_name": "AirTag 4 Pack",
+      "description": "Item trackers, pack of four",
+      "sku": "ACC-AIRTAG-4",
+      "price": "100.00",
+      "is_active": true,
+      "categories": [
+        "Accessories"
+      ]
+    },
+    {
+      "product_name": "Apple Pencil Pro",
+      "description": "Stylus for iPad",
+      "sku": "ACC-PENCIL-PRO",
+      "price": "100.00",
+      "is_active": true,
+      "categories": [
+        "Accessories"
+      ]
+    },
+    {
+      "product_name": "Apple Pencil USB-C",
+      "description": "Stylus for iPad",
+      "sku": "ACC-PENCIL-USBC",
+      "price": "100.00",
+      "is_active": true,
+      "categories": [
+        "Accessories"
+      ]
+    },
+    {
+      "product_name": "Magic Keyboard for iPad Pro 11-inch",
+      "description": "Keyboard case with trackpad",
+      "sku": "ACC-MKB-PRO11",
+      "price": "300.00",
+      "is_active": true,
+      "categories": [
+        "Accessories"
+      ]
+    },
+    {
+      "product_name": "Magic Keyboard for iPad Pro 13-inch",
+      "description": "Keyboard case with trackpad",
+      "sku": "ACC-MKB-PRO13",
+      "price": "300.00",
+      "is_active": true,
+      "categories": [
+        "Accessories"
+      ]
+    },
+    {
+      "product_name": "Magic Keyboard for iPad Air 13-inch",
+      "description": "Keyboard case with trackpad",
+      "sku": "ACC-MKB-AIR13",
+      "price": "300.00",
+      "is_active": true,
+      "categories": [
+        "Accessories"
+      ]
+    },
+    {
+      "product_name": "Smart Folio",
+      "description": "iPad cover",
+      "sku": "ACC-FOLIO",
+      "price": "100.00",
+      "is_active": true,
+      "categories": [
+        "Accessories"
+      ]
+    },
+    {
+      "product_name": "Magic Keyboard",
+      "description": "Wireless Mac keyboard",
+      "sku": "ACC-MK",
+      "price": "100.00",
+      "is_active": true,
+      "categories": [
+        "Accessories"
+      ]
+    },
+    {
+      "product_name": "Magic Keyboard with Touch ID",
+      "description": "Wireless Mac keyboard",
+      "sku": "ACC-MK-TID",
+      "price": "100.00",
+      "is_active": true,
+      "categories": [
+        "Accessories"
+      ]
+    },
+    {
+      "product_name": "Magic Keyboard with Touch ID and Numeric Keypad",
+      "description": "Wireless Mac keyboard",
+      "sku": "ACC-MK-NUM",
+      "price": "200.00",
+      "is_active": true,
+      "categories": [
+        "Accessories"
+      ]
+    },
+    {
+      "product_name": "Magic Mouse White",
+      "description": "Wireless mouse",
+      "sku": "ACC-MOUSE-WHI",
+      "price": "100.00",
+      "is_active": true,
+      "categories": [
+        "Accessories"
+      ]
+    },
+    {
+      "product_name": "Magic Mouse Black",
+      "description": "Wireless mouse",
+      "sku": "ACC-MOUSE-BLA",
+      "price": "100.00",
+      "is_active": true,
+      "categories": [
+        "Accessories"
+      ]
+    },
+    {
+      "product_name": "Magic Trackpad White",
+      "description": "Wireless trackpad",
+      "sku": "ACC-TRACK-WHI",
+      "price": "100.00",
+      "is_active": true,
+      "categories": [
+        "Accessories"
+      ]
+    },
+    {
+      "product_name": "Magic Trackpad Black",
+      "description": "Wireless trackpad",
+      "sku": "ACC-TRACK-BLA",
+      "price": "100.00",
+      "is_active": true,
+      "categories": [
+        "Accessories"
+      ]
+    },
+    {
+      "product_name": "iPhone 17 Silicone Case",
+      "description": "Protective case with MagSafe",
+      "sku": "NEW-IPH-CASE",
+      "price": "100.00",
+      "is_active": true,
+      "categories": [
+        "iPhone",
+        "Accessories"
+      ]
+    },
+    {
+      "product_name": "MagSafe Charger",
+      "description": "Wireless charger for iPhone and AirPods",
+      "sku": "NEW-MAGSAFE",
+      "price": "100.00",
+      "is_active": true,
+      "categories": [
+        "iPhone",
+        "Audio",
+        "Accessories"
+      ]
+    },
+    {
+      "product_name": "Magic Keyboard Folio",
+      "description": "Keyboard folio for iPad",
+      "sku": "NEW-IPAD-FOLIO",
+      "price": "200.00",
+      "is_active": true,
+      "categories": [
+        "iPad",
+        "Accessories"
+      ]
+    },
+    {
+      "product_name": "70W USB-C Power Adapter",
+      "description": "Fast charger for MacBook",
+      "sku": "NEW-USBC-70W",
+      "price": "100.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Accessories",
+        "Laptops"
+      ]
+    },
+    {
+      "product_name": "Thunderbolt 5 Cable",
+      "description": "Connects a Mac to a display",
+      "sku": "NEW-TB5-CABLE",
+      "price": "100.00",
+      "is_active": true,
+      "categories": [
+        "Mac",
+        "Displays",
+        "Accessories"
+      ]
+    },
+    {
+      "product_name": "Apple Watch Sport Band",
+      "description": "Replacement watch band",
+      "sku": "NEW-SPORT-BAND",
+      "price": "100.00",
+      "is_active": true,
+      "categories": [
+        "Apple Watch",
+        "Accessories",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Beats Studio Pro",
+      "description": "Wireless over-ear headphones",
+      "sku": "NEW-BEATS-STUDIO",
+      "price": "300.00",
+      "is_active": true,
+      "categories": [
+        "Audio",
+        "Wearables"
+      ]
+    },
+    {
+      "product_name": "Siri Remote",
+      "description": "Remote for Apple TV 4K",
+      "sku": "NEW-SIRI-REMOTE",
+      "price": "100.00",
+      "is_active": true,
+      "categories": [
+        "TV and Home",
+        "Accessories"
+      ]
+    },
+    {
+      "product_name": "Apple Vision Pro Travel Case",
+      "description": "Carrying case for Vision Pro",
+      "sku": "NEW-VISION-CASE",
+      "price": "200.00",
+      "is_active": true,
+      "categories": [
+        "Vision",
+        "Accessories"
+      ]
+    }
+  ],
+  "customers": [
+    {
+      "first_name": "Emma",
+      "last_name": "Wilson",
+      "email": "emma.wilson@example.com",
+      "phone_number": "+1-555-0101",
+      "is_active": true,
+      "profile": {
+        "date_of_birth": "1992-03-14",
+        "preferences": {
+          "hobbies": [
+            "yoga"
+          ],
+          "newsletter": true
+        }
+      },
+      "addresses": [
+        {
+          "address_type": "home",
+          "address_line1": "12 Oak Street",
+          "address_line2": "Apt 4B",
+          "city": "Austin",
+          "state": "TX",
+          "zip_code": "78701"
+        },
+        {
+          "address_type": "billing",
+          "address_line1": "PO Box 455",
+          "address_line2": "",
+          "city": "Austin",
+          "state": "TX",
+          "zip_code": "78702"
+        }
+      ]
+    },
+    {
+      "first_name": "Liam",
+      "last_name": "Brown",
+      "email": "liam.brown@example.com",
+      "phone_number": "+1-555-0102",
+      "is_active": true,
+      "profile": {
+        "date_of_birth": "1988-07-22",
+        "preferences": {
+          "hobbies": [
+            "cycling"
+          ],
+          "newsletter": false
+        }
+      },
+      "addresses": [
+        {
+          "address_type": "home",
+          "address_line1": "88 Maple Avenue",
+          "address_line2": "",
+          "city": "Seattle",
+          "state": "WA",
+          "zip_code": "98101"
+        }
+      ]
+    },
+    {
+      "first_name": "Sofia",
+      "last_name": "Garcia",
+      "email": "sofia.garcia@example.com",
+      "phone_number": "+1-555-0103",
+      "is_active": true,
+      "profile": {
+        "date_of_birth": "1995-11-02",
+        "preferences": {
+          "hobbies": [
+            "painting"
+          ],
+          "newsletter": true
+        }
+      },
+      "addresses": [
+        {
+          "address_type": "home",
+          "address_line1": "5 Sunset Road",
+          "address_line2": "",
+          "city": "Los Angeles",
+          "state": "CA",
+          "zip_code": "90001"
+        }
+      ]
+    },
+    {
+      "first_name": "Noah",
+      "last_name": "Johnson",
+      "email": "noah.johnson@example.com",
+      "phone_number": "",
+      "is_active": true,
+      "profile": {
+        "date_of_birth": "2001-01-30",
+        "preferences": {
+          "hobbies": [
+            "gaming"
+          ],
+          "newsletter": false
+        }
+      },
+      "addresses": [
+        {
+          "address_type": "home",
+          "address_line1": "31 Pine Lane",
+          "address_line2": "",
+          "city": "Denver",
+          "state": "CO",
+          "zip_code": "80202"
+        }
+      ]
+    },
+    {
+      "first_name": "Aisha",
+      "last_name": "Khan",
+      "email": "aisha.khan@example.com",
+      "phone_number": "+1-555-0105",
+      "is_active": true,
+      "profile": {
+        "date_of_birth": "1990-05-18",
+        "preferences": {
+          "hobbies": [
+            "photography"
+          ],
+          "newsletter": true
+        }
+      },
+      "addresses": [
+        {
+          "address_type": "home",
+          "address_line1": "9 River Street",
+          "address_line2": "Unit 2",
+          "city": "Chicago",
+          "state": "IL",
+          "zip_code": "60601"
+        },
+        {
+          "address_type": "shipping",
+          "address_line1": "400 Office Park",
+          "address_line2": "Floor 3",
+          "city": "Chicago",
+          "state": "IL",
+          "zip_code": "60606"
+        }
+      ]
+    },
+    {
+      "first_name": "Kenji",
+      "last_name": "Tanaka",
+      "email": "kenji.tanaka@example.com",
+      "phone_number": "+1-555-0106",
+      "is_active": true,
+      "profile": {
+        "date_of_birth": "1985-09-09",
+        "preferences": {
+          "hobbies": [
+            "music"
+          ],
+          "newsletter": false
+        }
+      },
+      "addresses": [
+        {
+          "address_type": "home",
+          "address_line1": "77 Bay Street",
+          "address_line2": "",
+          "city": "San Francisco",
+          "state": "CA",
+          "zip_code": "94105"
+        }
+      ]
+    },
+    {
+      "first_name": "Priya",
+      "last_name": "Sharma",
+      "email": "priya.sharma@example.com",
+      "phone_number": "+1-555-0107",
+      "is_active": true,
+      "profile": {
+        "date_of_birth": "1998-12-25",
+        "preferences": {
+          "hobbies": [
+            "coding"
+          ],
+          "newsletter": true
+        }
+      },
+      "addresses": [
+        {
+          "address_type": "home",
+          "address_line1": "14 College Road",
+          "address_line2": "",
+          "city": "Boston",
+          "state": "MA",
+          "zip_code": "02108"
+        }
+      ]
+    },
+    {
+      "first_name": "Lucas",
+      "last_name": "Martin",
+      "email": "lucas.martin@example.com",
+      "phone_number": "+1-555-0108",
+      "is_active": true,
+      "profile": {
+        "date_of_birth": "1979-04-03",
+        "preferences": {
+          "hobbies": [
+            "running"
+          ],
+          "newsletter": false
+        }
+      },
+      "addresses": [
+        {
+          "address_type": "home",
+          "address_line1": "250 Lake Drive",
+          "address_line2": "",
+          "city": "Miami",
+          "state": "FL",
+          "zip_code": "33101"
+        }
+      ]
+    },
+    {
+      "first_name": "Chloe",
+      "last_name": "Dubois",
+      "email": "chloe.dubois@example.com",
+      "phone_number": "",
+      "is_active": true,
+      "profile": {
+        "date_of_birth": null,
+        "preferences": {
+          "hobbies": [
+            "travel"
+          ],
+          "newsletter": true
+        }
+      },
+      "addresses": [
+        {
+          "address_type": "home",
+          "address_line1": "63 Elm Street",
+          "address_line2": "",
+          "city": "New York",
+          "state": "NY",
+          "zip_code": "10001"
+        }
+      ]
+    },
+    {
+      "first_name": "Mateo",
+      "last_name": "Lopez",
+      "email": "mateo.lopez@example.com",
+      "phone_number": "+1-555-0110",
+      "is_active": true,
+      "profile": {
+        "date_of_birth": "1993-08-16",
+        "preferences": {
+          "hobbies": [
+            "cooking"
+          ],
+          "newsletter": false
+        }
+      },
+      "addresses": [
+        {
+          "address_type": "home",
+          "address_line1": "18 Desert Way",
+          "address_line2": "",
+          "city": "Phoenix",
+          "state": "AZ",
+          "zip_code": "85001"
+        }
+      ]
+    },
+    {
+      "first_name": "Grace",
+      "last_name": "Lee",
+      "email": "grace.lee@example.com",
+      "phone_number": "+1-555-0111",
+      "is_active": true,
+      "profile": null,
+      "addresses": []
+    },
+    {
+      "first_name": "Oliver",
+      "last_name": "Smith",
+      "email": "oliver.smith@example.com",
+      "phone_number": "+1-555-0112",
+      "is_active": false,
+      "profile": null,
+      "addresses": []
+    }
+  ],
+  "orders": [
+    {
+      "order_number": "ORD-0001",
+      "customer": "emma.wilson@example.com",
+      "order_date": "2026-11-14T10:15:00Z",
+      "order_status": "delivered",
+      "total_amount": "1400.00",
+      "shipping_address": {
+        "address_type": "home",
+        "address_line1": "12 Oak Street"
+      },
+      "items": [
+        {
+          "sku": "IPH-18PRO-256GB-BLA",
+          "quantity": 1,
+          "unit_price": "1200.00"
+        },
+        {
+          "sku": "AUD-APP3",
+          "quantity": 1,
+          "unit_price": "200.00"
+        }
+      ]
+    },
+    {
+      "order_number": "ORD-0002",
+      "customer": "liam.brown@example.com",
+      "order_date": "2026-11-15T14:20:00Z",
+      "order_status": "delivered",
+      "total_amount": "1500.00",
+      "shipping_address": {
+        "address_type": "home",
+        "address_line1": "88 Maple Avenue"
+      },
+      "items": [
+        {
+          "sku": "MAC-AIR13-M5-16GB-512GB-MID",
+          "quantity": 1,
+          "unit_price": "1300.00"
+        },
+        {
+          "sku": "ACC-MOUSE-BLA",
+          "quantity": 2,
+          "unit_price": "100.00"
+        }
+      ]
+    },
+    {
+      "order_number": "ORD-0003",
+      "customer": "sofia.garcia@example.com",
+      "order_date": "2026-11-17T09:05:00Z",
+      "order_status": "delivered",
+      "total_amount": "1000.00",
+      "shipping_address": {
+        "address_type": "home",
+        "address_line1": "5 Sunset Road"
+      },
+      "items": [
+        {
+          "sku": "IPAD-AIR11-256GB-WIFI-BLU",
+          "quantity": 1,
+          "unit_price": "800.00"
+        },
+        {
+          "sku": "ACC-PENCIL-PRO",
+          "quantity": 1,
+          "unit_price": "100.00"
+        },
+        {
+          "sku": "ACC-FOLIO",
+          "quantity": 1,
+          "unit_price": "100.00"
+        }
+      ]
+    },
+    {
+      "order_number": "ORD-0004",
+      "customer": "noah.johnson@example.com",
+      "order_date": "2026-11-20T18:45:00Z",
+      "order_status": "cancelled",
+      "total_amount": "2200.00",
+      "shipping_address": {
+        "address_type": "home",
+        "address_line1": "31 Pine Lane"
+      },
+      "items": [
+        {
+          "sku": "IPH-DUO-512GB-NIGSKY",
+          "quantity": 1,
+          "unit_price": "2200.00"
+        }
+      ]
+    },
+    {
+      "order_number": "ORD-0005",
+      "customer": "aisha.khan@example.com",
+      "order_date": "2026-11-23T11:30:00Z",
+      "order_status": "delivered",
+      "total_amount": "12300.00",
+      "shipping_address": {
+        "address_type": "shipping",
+        "address_line1": "400 Office Park"
+      },
+      "items": [
+        {
+          "sku": "MAC-STUDIO-M5ULTRA-96GB-1TB-SIL",
+          "quantity": 1,
+          "unit_price": "5500.00"
+        },
+        {
+          "sku": "DSP-XDR",
+          "quantity": 2,
+          "unit_price": "3300.00"
+        },
+        {
+          "sku": "ACC-MK-NUM",
+          "quantity": 1,
+          "unit_price": "200.00"
+        }
+      ]
+    },
+    {
+      "order_number": "ORD-0006",
+      "customer": "kenji.tanaka@example.com",
+      "order_date": "2026-11-27T08:00:00Z",
+      "order_status": "delivered",
+      "total_amount": "1300.00",
+      "shipping_address": {
+        "address_type": "home",
+        "address_line1": "77 Bay Street"
+      },
+      "items": [
+        {
+          "sku": "WAT-U4-TIT-49mm-CELL-NAT",
+          "quantity": 1,
+          "unit_price": "800.00"
+        },
+        {
+          "sku": "AUD-MAX2-MID",
+          "quantity": 1,
+          "unit_price": "500.00"
+        }
+      ]
+    },
+    {
+      "order_number": "ORD-0007",
+      "customer": "priya.sharma@example.com",
+      "order_date": "2026-11-27T21:10:00Z",
+      "order_status": "delivered",
+      "total_amount": "800.00",
+      "shipping_address": {
+        "address_type": "home",
+        "address_line1": "14 College Road"
+      },
+      "items": [
+        {
+          "sku": "MAC-NEO-A18PRO-8GB-256GB-CIT",
+          "quantity": 1,
+          "unit_price": "700.00"
+        },
+        {
+          "sku": "AUD-AP5",
+          "quantity": 1,
+          "unit_price": "100.00"
+        }
+      ]
+    },
+    {
+      "order_number": "ORD-0008",
+      "customer": "lucas.martin@example.com",
+      "order_date": "2026-11-30T13:40:00Z",
+      "order_status": "delivered",
+      "total_amount": "2100.00",
+      "shipping_address": {
+        "address_type": "home",
+        "address_line1": "250 Lake Drive"
+      },
+      "items": [
+        {
+          "sku": "IPH-17-256GB-SAG",
+          "quantity": 2,
+          "unit_price": "900.00"
+        },
+        {
+          "sku": "ACC-AIRTAG-4",
+          "quantity": 3,
+          "unit_price": "100.00"
+        }
+      ]
+    },
+    {
+      "order_number": "ORD-0009",
+      "customer": "emma.wilson@example.com",
+      "order_date": "2026-12-02T16:25:00Z",
+      "order_status": "delivered",
+      "total_amount": "600.00",
+      "shipping_address": {
+        "address_type": "home",
+        "address_line1": "12 Oak Street"
+      },
+      "items": [
+        {
+          "sku": "WAT-S12-ALU-42mm-GPS-LIGGOL",
+          "quantity": 1,
+          "unit_price": "400.00"
+        },
+        {
+          "sku": "HOME-HPM2-WHI",
+          "quantity": 2,
+          "unit_price": "100.00"
+        }
+      ]
+    },
+    {
+      "order_number": "ORD-0010",
+      "customer": "aisha.khan@example.com",
+      "order_date": "2026-12-05T10:50:00Z",
+      "order_status": "delivered",
+      "total_amount": "9000.00",
+      "shipping_address": {
+        "address_type": "shipping",
+        "address_line1": "400 Office Park"
+      },
+      "items": [
+        {
+          "sku": "MAC-IMAC-M6-16GB-512GB-BLU",
+          "quantity": 5,
+          "unit_price": "1700.00"
+        },
+        {
+          "sku": "ACC-TRACK-WHI",
+          "quantity": 5,
+          "unit_price": "100.00"
+        }
+      ]
+    },
+    {
+      "order_number": "ORD-0011",
+      "customer": "chloe.dubois@example.com",
+      "order_date": "2026-12-08T12:00:00Z",
+      "order_status": "shipped",
+      "total_amount": "3900.00",
+      "shipping_address": {
+        "address_type": "home",
+        "address_line1": "63 Elm Street"
+      },
+      "items": [
+        {
+          "sku": "VIS-PRO-512GB",
+          "quantity": 1,
+          "unit_price": "3900.00"
+        }
+      ]
+    },
+    {
+      "order_number": "ORD-0012",
+      "customer": "mateo.lopez@example.com",
+      "order_date": "2026-12-10T19:35:00Z",
+      "order_status": "cancelled",
+      "total_amount": "2600.00",
+      "shipping_address": {
+        "address_type": "home",
+        "address_line1": "18 Desert Way"
+      },
+      "items": [
+        {
+          "sku": "IPAD-PRO13-1TB-CELL-SIL",
+          "quantity": 1,
+          "unit_price": "2300.00"
+        },
+        {
+          "sku": "ACC-MKB-PRO13",
+          "quantity": 1,
+          "unit_price": "300.00"
+        }
+      ]
+    },
+    {
+      "order_number": "ORD-0013",
+      "customer": "liam.brown@example.com",
+      "order_date": "2026-12-15T15:15:00Z",
+      "order_status": "shipped",
+      "total_amount": "1000.00",
+      "shipping_address": {
+        "address_type": "home",
+        "address_line1": "88 Maple Avenue"
+      },
+      "items": [
+        {
+          "sku": "IPH-17E-256GB-BLA",
+          "quantity": 1,
+          "unit_price": "700.00"
+        },
+        {
+          "sku": "HOME-ATV4K",
+          "quantity": 1,
+          "unit_price": "300.00"
+        }
+      ]
+    },
+    {
+      "order_number": "ORD-0014",
+      "customer": "kenji.tanaka@example.com",
+      "order_date": "2026-12-18T09:45:00Z",
+      "order_status": "shipped",
+      "total_amount": "4600.00",
+      "shipping_address": {
+        "address_type": "home",
+        "address_line1": "77 Bay Street"
+      },
+      "items": [
+        {
+          "sku": "MAC-PRO16-M5MAX-36GB-2TB-SPABLA",
+          "quantity": 1,
+          "unit_price": "4200.00"
+        },
+        {
+          "sku": "ACC-AIRTAG-1",
+          "quantity": 4,
+          "unit_price": "100.00"
+        }
+      ]
+    },
+    {
+      "order_number": "ORD-0015",
+      "customer": "priya.sharma@example.com",
+      "order_date": "2026-12-20T20:30:00Z",
+      "order_status": "paid",
+      "total_amount": "800.00",
+      "shipping_address": {
+        "address_type": "home",
+        "address_line1": "14 College Road"
+      },
+      "items": [
+        {
+          "sku": "IPAD-MINI85-128GB-WIFI-STA",
+          "quantity": 1,
+          "unit_price": "700.00"
+        },
+        {
+          "sku": "ACC-PENCIL-USBC",
+          "quantity": 1,
+          "unit_price": "100.00"
+        }
+      ]
+    },
+    {
+      "order_number": "ORD-0016",
+      "customer": "grace.lee@example.com",
+      "order_date": "2026-12-22T11:11:00Z",
+      "order_status": "pending",
+      "total_amount": "2300.00",
+      "shipping_address": null,
+      "items": [
+        {
+          "sku": "IPH-18PMAX-1TB-BUR",
+          "quantity": 1,
+          "unit_price": "1900.00"
+        },
+        {
+          "sku": "AUD-APP3",
+          "quantity": 2,
+          "unit_price": "200.00"
+        }
+      ]
+    },
+    {
+      "order_number": "ORD-0017",
+      "customer": "emma.wilson@example.com",
+      "order_date": "2026-12-23T17:05:00Z",
+      "order_status": "pending",
+      "total_amount": "1000.00",
+      "shipping_address": {
+        "address_type": "home",
+        "address_line1": "12 Oak Street"
+      },
+      "items": [
+        {
+          "sku": "HOME-VIEW",
+          "quantity": 1,
+          "unit_price": "300.00"
+        },
+        {
+          "sku": "HOME-HP2-MID",
+          "quantity": 2,
+          "unit_price": "300.00"
+        },
+        {
+          "sku": "ACC-AIRTAG-4",
+          "quantity": 1,
+          "unit_price": "100.00"
+        }
+      ]
+    }
+  ]
+}
