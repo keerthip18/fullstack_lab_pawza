@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react'
 import { apiFetch } from './api.js'
+import ConfirmDelete from './ConfirmDelete.jsx'
 import CustomerDetails from './CustomerDetails.jsx'
 import CustomerForm from './CustomerForm.jsx'
-import DeleteCustomer from './DeleteCustomer.jsx'
+import IconButton from './IconButton.jsx'
 import { DeleteIcon, EditIcon, ViewIcon } from './Icons.jsx'
 
 function CustomerList() {
@@ -143,12 +144,19 @@ function CustomerList() {
       )}
 
       {deleting && (
-        <DeleteCustomer
+        <ConfirmDelete
           key={deleting.id}
-          customer={deleting}
-          onDeleted={handleDeleted}
+          noun="customer"
+          path={`/customers/${deleting.id}/`}
+          onDeleted={() => handleDeleted(deleting.id)}
           onClose={() => setDeleting(null)}
-        />
+        >
+          This deletes{' '}
+          <strong className="font-semibold">
+            {deleting.first_name} {deleting.last_name}
+          </strong>{' '}
+          ({deleting.email}), along with their profile and addresses. You can&apos;t undo this.
+        </ConfirmDelete>
       )}
 
       {/* key makes React build a fresh modal for each customer. */}
@@ -160,23 +168,6 @@ function CustomerList() {
         />
       )}
     </>
-  )
-}
-
-// title is the tooltip. label tells screen readers which customer it is for.
-function IconButton({ title, label, onClick, danger = false, children }) {
-  return (
-    <button
-      type="button"
-      title={title}
-      aria-label={label}
-      onClick={onClick}
-      className={`cursor-pointer rounded-full p-1.5 transition duration-300 active:scale-90 sm:p-2 ${
-        danger ? 'text-red-600 hover:bg-red-600/10' : 'text-link hover:bg-link/10'
-      }`}
-    >
-      {children}
-    </button>
   )
 }
 
