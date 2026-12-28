@@ -4,6 +4,7 @@ import Checkout from './Checkout.jsx'
 import CustomerList from './CustomerList.jsx'
 import OrderList from './OrderList.jsx'
 import ProductList from './ProductList.jsx'
+import Story from './Story.jsx'
 
 const PAGES = {
   customers: {
@@ -47,6 +48,8 @@ function App() {
   // localStorage remembers the choice after a refresh. It only stores text.
   const [showApi, setShowApi] = useState(() => localStorage.getItem('showApi') === 'true')
 
+  const [showStory, setShowStory] = useState(false)
+
   function toggleApi() {
     localStorage.setItem('showApi', String(!showApi))
     setShowApi(!showApi)
@@ -57,13 +60,20 @@ function App() {
       {/* The see-through bar that stays at the top while you scroll. */}
       <header className="sticky top-0 z-10 bg-page/80 backdrop-blur-xl backdrop-saturate-150">
         <div className="mx-auto flex h-14 max-w-5xl items-center gap-2.5 px-6">
-          {/* alt is empty because the name is written right next to it. */}
-          <img
-            src="/milo.svg"
-            alt=""
-            className="size-10 transition-transform duration-500 ease-smooth hover:scale-110 hover:-rotate-6"
-          />
-          <span className="hidden font-semibold sm:inline">Pawza</span>
+          <button
+            type="button"
+            onClick={() => setShowStory(true)}
+            aria-label="The story of Pawza"
+            title="The story of Pawza"
+            className="group flex shrink-0 cursor-pointer items-center gap-2.5"
+          >
+            <img
+              src="/milo.svg"
+              alt=""
+              className="size-10 transition-transform duration-500 ease-smooth group-hover:scale-110 group-hover:-rotate-6"
+            />
+            <span className="hidden font-semibold sm:inline">Pawza</span>
+          </button>
           <nav className="flex gap-2 text-[13px] sm:ml-6 sm:gap-6 sm:text-sm">
             {Object.entries(PAGES).map(([name, { title }]) => (
               <a
@@ -99,6 +109,7 @@ function App() {
       </div>
 
       {showApi && <ApiPanel />}
+      {showStory && <Story onClose={() => setShowStory(false)} />}
     </>
   )
 }

@@ -75,10 +75,11 @@ function CustomerList() {
           <table className="w-full text-left">
             <thead className="text-sm text-muted">
               <tr>
-                <th className="px-2 py-3 sm:px-4 font-medium">First name</th>
-                <th className="px-2 py-3 sm:px-4 font-medium">Last name</th>
+                {/* The names take most of the width, so Active stays close to Actions. */}
+                <th className="w-[35%] px-2 py-3 sm:px-4 font-medium">First name</th>
+                <th className="w-[35%] px-2 py-3 sm:px-4 font-medium">Last name</th>
                 <th className="px-2 py-3 sm:px-4 font-medium">Active</th>
-                <th className="px-2 py-3 sm:px-4 font-medium">Actions</th>
+                <th className="px-2 py-3 sm:px-4 text-right font-medium">Actions</th>
               </tr>
             </thead>
             <tbody>
@@ -100,7 +101,7 @@ function CustomerList() {
                   </td>
                   <td className="px-2 py-4 sm:px-4">
                     {/* The negative margin lines the icons up with the column heading. */}
-                    <div className="-my-2 -ml-1.5 flex sm:-ml-2 sm:gap-1">
+                    <div className="-my-2 -mr-1.5 flex justify-end sm:-mr-2 sm:gap-1">
                       <IconButton
                         title="View"
                         label={`View ${customer.first_name} ${customer.last_name}`}

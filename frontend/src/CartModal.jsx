@@ -96,7 +96,7 @@ function CartModal({ items, customers, onChangeQuantity, onOrdered, onClose }) {
           <ul className="space-y-3">
             {items.map(({ product, quantity }) => (
               <li key={product.id} className="flex gap-4 rounded-2xl bg-page p-4">
-                <ProductImage name={product.product_name} className="size-20 shrink-0" />
+                <ProductImage product={product} className="size-20 shrink-0" />
                 <div className="min-w-0 flex-1">
                   <div className="flex justify-between gap-4">
                     <span className="font-medium">{product.product_name}</span>

@@ -1,4 +1,6 @@
-// Draws a picture of a product from its name, because the database has no photos.
+import { useState } from 'react'
+
+// Shows the product's photo. Without one, it draws a picture from the name.
 // The name decides the shape ("iPad") and the color ("Blue").
 
 // Longer names come first, so "Sky Blue" is found before "Blue".
@@ -72,7 +74,28 @@ const SHAPES = [
   [/mac studio|mac mini/i, MiniComputer],
 ]
 
-function ProductImage({ name, className = '' }) {
+function ProductImage({ product, className = '' }) {
+  // The link that failed to load, if any. A new link gets a new chance.
+  const [brokenUrl, setBrokenUrl] = useState(null)
+  const { product_name: name, image_url: url } = product
+
+  if (url && url !== brokenUrl) {
+    return (
+      <img
+        src={url}
+        // Empty because the name is always written next to the picture.
+        alt=""
+        loading="lazy"
+        // Don't tell the photo's website which page it is shown on.
+        referrerPolicy="no-referrer"
+        onError={() => setBrokenUrl(url)}
+        // object-contain fits the whole photo in, and mix-blend-multiply lets a
+        // white background blend into the gray behind it.
+        className={`object-contain mix-blend-multiply ${className}`}
+      />
+    )
+  }
+
   const Shape = SHAPES.find(([pattern]) => pattern.test(name))?.[1] ?? Box
   const color = COLORS.find(([colorName]) => name.endsWith(colorName))?.[1]
 

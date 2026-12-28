@@ -3,12 +3,16 @@ import { apiFetch } from './api.js'
 import Input from './Input.jsx'
 import { inputStyle } from './inputStyle.js'
 import Modal from './Modal.jsx'
+import ProductImage from './ProductImage.jsx'
 
 // Like CustomerForm: with a product it edits, without one it adds.
 function ProductForm({ product, categories, onSaved, onClose }) {
   const isEditing = Boolean(product)
   const title = isEditing ? 'Edit product' : 'Add product'
   const oldCategoryIds = (product?.categories ?? []).map((category) => category.id)
+
+  // Kept in state so the preview changes while you type.
+  const [imageUrl, setImageUrl] = useState(product?.image_url ?? '')
 
   const [saving, setSaving] = useState(false)
   const [fieldErrors, setFieldErrors] = useState({})
@@ -23,6 +27,7 @@ function ProductForm({ product, categories, onSaved, onClose }) {
       product_name: values.get('product_name'),
       sku: values.get('sku'),
       price: values.get('price'),
+      image_url: imageUrl.trim(),
       description: values.get('description'),
       is_active: values.get('is_active') === 'on',
       // getAll gives every ticked box. This fills the product_category table.
@@ -71,6 +76,15 @@ function ProductForm({ product, categories, onSaved, onClose }) {
         <div className="grid gap-5 sm:grid-cols-2">
           <Input label="SKU" name="sku" defaultValue={product?.sku} maxLength={100} required errors={fieldErrors} />
           <Input label="Price (USD)" name="price" type="number" min="0" max="99999999.99" step="0.01" defaultValue={product?.price} required errors={fieldErrors} />
+        </div>
+        <div className="flex items-start gap-4">
+          <div className="min-w-0 flex-1">
+            <Input label="Photo link (optional)" name="image_url" type="url" value={imageUrl} onChange={(event) => setImageUrl(event.target.value)} placeholder="https://..." maxLength={500} errors={fieldErrors} />
+          </div>
+          {/* Shows the drawing when there is no link, or when it doesn't work. */}
+          <div className="rounded-xl bg-page p-1.5">
+            <ProductImage product={{ product_name: product?.product_name ?? '', image_url: imageUrl.trim() }} className="size-16" />
+          </div>
         </div>
         <div>
           <label htmlFor="description" className="mb-1.5 block text-sm text-muted">

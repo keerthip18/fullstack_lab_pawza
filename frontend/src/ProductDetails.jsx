@@ -3,6 +3,7 @@ import { apiFetch } from './api.js'
 import Field from './Field.jsx'
 import { formatPrice } from './formatPrice.js'
 import Modal from './Modal.jsx'
+import ProductImage from './ProductImage.jsx'
 
 function ProductDetails({ productId, onClose }) {
   const [product, setProduct] = useState(null)
@@ -36,6 +37,9 @@ function ProductDetails({ productId, onClose }) {
 function ProductInfo({ product }) {
   return (
     <div className="animate-rise">
+      <div className="mb-6 rounded-2xl bg-page p-4">
+        <ProductImage product={product} className="mx-auto size-48" />
+      </div>
       <dl className="space-y-2">
         <Field label="Name" value={product.product_name} />
         <Field label="Price" value={formatPrice(product.price)} />

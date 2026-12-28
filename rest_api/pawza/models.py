@@ -65,6 +65,8 @@ class Product(models.Model):
     sku = models.CharField(max_length=100, unique=True)
     # Decimal, not float: floats can't store amounts like 0.10 exactly.
     price = models.DecimalField(max_digits=10, decimal_places=2)
+    # The web address of a photo. Empty means the website draws a picture instead.
+    image_url = models.URLField(max_length=500, blank=True, default="")
     # A shortcut through ProductCategory, so we can write product.categories.
     # It adds no column. The names are in quotes because they come later in this file.
     categories = models.ManyToManyField(

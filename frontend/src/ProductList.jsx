@@ -121,7 +121,7 @@ function ProductList() {
                 <th className="px-2 py-3 font-medium sm:px-4">Price</th>
                 {/* Hidden on a phone to save room. The details pop-up shows it too. */}
                 <th className="hidden px-2 py-3 font-medium sm:table-cell sm:px-4">Active</th>
-                <th className="px-2 py-3 font-medium sm:px-4">Actions</th>
+                <th className="px-2 py-3 text-right font-medium sm:px-4">Actions</th>
               </tr>
             </thead>
             <tbody>
@@ -141,7 +141,7 @@ function ProductList() {
                     )}
                   </td>
                   <td className="px-2 py-4 sm:px-4">
-                    <div className="-my-2 -ml-1.5 flex sm:-ml-2 sm:gap-1">
+                    <div className="-my-2 -mr-1.5 flex justify-end sm:-mr-2 sm:gap-1">
                       <IconButton
                         title="View"
                         label={`View ${product.product_name}`}

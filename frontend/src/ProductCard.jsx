@@ -20,7 +20,7 @@ function ProductCard({ product, inCart, onAdd }) {
     <li className="group flex animate-rise flex-col rounded-card bg-white p-3 shadow-card sm:p-4">
       <div className="rounded-2xl bg-page p-4">
         <ProductImage
-          name={product.product_name}
+          product={product}
           className="mx-auto aspect-square w-full max-w-44 transition-transform duration-500 ease-smooth group-hover:scale-105"
         />
       </div>
