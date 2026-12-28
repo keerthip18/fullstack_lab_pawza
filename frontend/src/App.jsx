@@ -1,6 +1,7 @@
 import { useState, useSyncExternalStore } from 'react'
 import ApiPanel from './ApiPanel.jsx'
 import CustomerList from './CustomerList.jsx'
+import OrderList from './OrderList.jsx'
 import ProductList from './ProductList.jsx'
 
 const PAGES = {
@@ -13,6 +14,11 @@ const PAGES = {
     title: 'Products',
     tagline: 'Everything you sell, in one place.',
     Content: ProductList,
+  },
+  orders: {
+    title: 'Orders',
+    tagline: 'Every sale, from pending to delivered.',
+    Content: OrderList,
   },
 }
 
@@ -52,7 +58,7 @@ function App() {
             className="size-10 transition-transform duration-500 ease-smooth hover:scale-110 hover:-rotate-6"
           />
           <span className="hidden font-semibold sm:inline">Pawza</span>
-          <nav className="flex gap-4 text-sm sm:ml-6 sm:gap-6">
+          <nav className="flex gap-3 text-sm sm:ml-6 sm:gap-6">
             {Object.entries(PAGES).map(([name, { title }]) => (
               <a
                 key={name}
@@ -102,7 +108,7 @@ function Switch({ label, checked, onChange }) {
       className="group ml-auto flex cursor-pointer items-center gap-2.5 text-sm"
     >
       {/* Only the first word on a phone, where there is less room. */}
-      <span className="sm:hidden">{label.split(' ')[0]}</span>
+      <span className="max-[380px]:hidden sm:hidden">{label.split(' ')[0]}</span>
       <span className="hidden sm:inline">{label}</span>
       <span className="h-6 w-10 rounded-full bg-black/20 p-0.5 transition-colors duration-300 group-aria-checked:bg-green-600">
         <span className="block size-5 rounded-full bg-white shadow transition-transform duration-300 ease-smooth group-aria-checked:translate-x-4" />

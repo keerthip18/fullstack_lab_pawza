@@ -1,18 +1,13 @@
 import { useEffect, useState } from 'react'
-import { apiFetch } from './api.js'
+import { loadJson } from './api.js'
 import ConfirmDelete from './ConfirmDelete.jsx'
+import FilterButton from './FilterButton.jsx'
 import { formatPrice } from './formatPrice.js'
 import IconButton from './IconButton.jsx'
 import { DeleteIcon, EditIcon, ViewIcon } from './Icons.jsx'
 import { inputStyle } from './inputStyle.js'
 import ProductDetails from './ProductDetails.jsx'
 import ProductForm from './ProductForm.jsx'
-
-async function loadJson(path) {
-  const response = await apiFetch(path)
-  if (!response.ok) throw new Error(`Request failed with status ${response.status}`)
-  return response.json()
-}
 
 function ProductList() {
   const [products, setProducts] = useState([])
@@ -99,17 +94,17 @@ function ProductList() {
 
       {/* One row that scrolls sideways on a phone, and wraps on a wider screen. */}
       <div role="group" aria-label="Filter by category" className="-mx-6 mb-5 flex animate-rise gap-2 overflow-x-auto px-6 py-1 sm:flex-wrap">
-        <CategoryButton active={categoryId === null} onClick={() => setCategoryId(null)}>
+        <FilterButton active={categoryId === null} onClick={() => setCategoryId(null)}>
           All
-        </CategoryButton>
+        </FilterButton>
         {categories.map((category) => (
-          <CategoryButton
+          <FilterButton
             key={category.id}
             active={categoryId === category.id}
             onClick={() => setCategoryId(category.id)}
           >
             {category.category_name}
-          </CategoryButton>
+          </FilterButton>
         ))}
       </div>
 
@@ -217,21 +212,6 @@ function ProductList() {
         />
       )}
     </>
-  )
-}
-
-function CategoryButton({ active, onClick, children }) {
-  return (
-    <button
-      type="button"
-      aria-pressed={active}
-      onClick={onClick}
-      className={`shrink-0 cursor-pointer rounded-full px-4 py-2 text-sm font-medium transition duration-300 active:scale-95 ${
-        active ? 'bg-ink text-white' : 'bg-white hover:bg-black/10'
-      }`}
-    >
-      {children}
-    </button>
   )
 }
 

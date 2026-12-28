@@ -65,3 +65,10 @@ export async function apiFetch(path, options = {}) {
     throw err
   }
 }
+
+// For the common case: get some data, or throw if the request was refused.
+export async function loadJson(path) {
+  const response = await apiFetch(path)
+  if (!response.ok) throw new Error(`Request failed with status ${response.status}`)
+  return response.json()
+}

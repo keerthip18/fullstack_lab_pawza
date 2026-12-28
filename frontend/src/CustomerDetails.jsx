@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { apiFetch } from './api.js'
 import Field from './Field.jsx'
+import { formatAddress } from './formatAddress.js'
 import Modal from './Modal.jsx'
 
 function CustomerDetails({ customerId, onClose }) {
@@ -64,18 +65,7 @@ function CustomerInfo({ customer }) {
         {addresses.map((address) => (
           <li key={address.id} className="rounded-2xl bg-page p-4">
             <p className="text-sm text-muted capitalize">{address.address_type}</p>
-            <p>
-              {/* filter(Boolean) skips the empty parts. */}
-              {[
-                address.address_line1,
-                address.address_line2,
-                address.city,
-                address.state,
-                address.zip_code,
-              ]
-                .filter(Boolean)
-                .join(', ')}
-            </p>
+            <p>{formatAddress(address)}</p>
           </li>
         ))}
       </ul>
